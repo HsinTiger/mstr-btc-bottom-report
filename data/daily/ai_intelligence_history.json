@@ -1,13 +1,321 @@
 {
   "schema": 2,
   "integrity_contract": "source_content_v1",
-  "updated_at": "2026-12-01T16:36:55+00:00",
-  "last_attempt_at": "2026-12-01T16:36:55+00:00",
-  "last_successful_fetch_at": "2026-12-01T16:36:55+00:00",
+  "updated_at": "2026-12-02T21:59:48+00:00",
+  "last_attempt_at": "2026-12-02T21:59:48+00:00",
+  "last_successful_fetch_at": "2026-12-02T21:59:48+00:00",
   "quality": {
     "status": "pass"
   },
   "items": [
+    {
+      "id": "nvidia-developer:b140b110e619a8ce7d37",
+      "url": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/",
+      "created_at": "2026-12-02T18:30:51+00:00",
+      "title": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
+      "text": "Agent Substrate: Advancing Kubernetes for Agents at Scale — AI agents spend most of their time idle, waiting on a human prompt, a tool result or a model response. Kubernetes wasn’t built for that. Running one Pod per...",
+      "source_key": "nvidia-developer",
+      "category_id": "engineering-methods",
+      "source_label": "NVIDIA Developer Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方工程",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 83.3,
+      "ranking_components_0_100": {
+        "source_quality": 97.0,
+        "keyword_relevance": 50.0,
+        "recency": 99.0
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "6c9d8802996fd7bba1e1fb59c4ad0de68aaff4c4839685d37e7d38b7b051d4ef"
+    },
+    {
+      "id": "nvidia-developer:ffaaca4a6f99baea3793",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "created_at": "2026-12-02T18:18:28+00:00",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "text": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX — Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "source_key": "nvidia-developer",
+      "category_id": "engineering-methods",
+      "source_label": "NVIDIA Developer Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方工程",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 83.3,
+      "ranking_components_0_100": {
+        "source_quality": 97.0,
+        "keyword_relevance": 50.0,
+        "recency": 98.9
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "5a3906d63e9f85912adab3acb392df672e3e9e11d3cded78585e524c395d0079"
+    },
+    {
+      "id": "transformers-releases:df4d582138149c864442",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "created_at": "2026-12-02T17:30:34+00:00",
+      "title": "Patch release v5.25.1",
+      "text": "Patch release v5.25.1 — # Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo - Fix activate_past_recording default value (#51640) by @Cyrilvallez - [kernels] Use mamba-ssm v6 and flash-attn4 v2 (#51587) by @kashif - [Kernels] Adjust kernels compat (#51621) by @vasqu **Full Changelog**: https://gith…",
+      "source_key": "transformers-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Transformers Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 82.2,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 98.7
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "316ff88d4931f23bac2df46f43b4eb8b17fbb980d86b7bc75b1b6da4eb68b3a0"
+    },
+    {
+      "id": "nvidia-developer:c874fa3a7bd8a0d08d34",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+      "created_at": "2026-12-02T15:01:09+00:00",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "text": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents — Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "source_key": "nvidia-developer",
+      "category_id": "engineering-methods",
+      "source_label": "NVIDIA Developer Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方工程",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 83.1,
+      "ranking_components_0_100": {
+        "source_quality": 97.0,
+        "keyword_relevance": 50.0,
+        "recency": 97.9
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "b5f33c6ec7f179cc190608b5f014a9f0b0eda838e87fd38b861ff3e1f4b57efa"
+    },
+    {
+      "id": "openai-news:1e64b36b869d8d72f4a2",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "created_at": "2026-12-02T01:05:00+00:00",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots — OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source_key": "openai-news",
+      "category_id": "ai-application-monetization",
+      "source_label": "OpenAI News",
+      "source_type": "official_feed",
+      "source_tier": "官方公司",
+      "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+      "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+      "ranking_score_0_100": 83.8,
+      "ranking_components_0_100": {
+        "source_quality": 100.0,
+        "keyword_relevance": 50.0,
+        "recency": 93.8
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "766080230322ed2fd3d0633834c228bba0e5f56948dfb713e5e0974c8826329c"
+    },
+    {
+      "id": "openai-news:02aec8b53abe4b2322f6",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "created_at": "2026-12-02T00:00:00+00:00",
+      "title": "Bringing dots to more people in ChatGPT",
+      "text": "Bringing dots to more people in ChatGPT — Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source_key": "openai-news",
+      "category_id": "ai-application-monetization",
+      "source_label": "OpenAI News",
+      "source_type": "official_feed",
+      "source_tier": "官方公司",
+      "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+      "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+      "ranking_score_0_100": 83.7,
+      "ranking_components_0_100": {
+        "source_quality": 100.0,
+        "keyword_relevance": 50.0,
+        "recency": 93.5
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "e1ff486a34620f1e74de6ad6c6d714d005656649d0136f442c0a3fe5c7c728da"
+    },
+    {
+      "id": "arxiv-ai:6cdaf33fbee0f43d4871",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "created_at": "2026-12-01T18:59:57+00:00",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "text": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents — Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agen…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 76.9,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 75.0,
+        "recency": 92.0
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "b4da03578234df0f9168ce009abf0b3d912b5ce1e173a95852bae19f57007fa9"
+    },
+    {
+      "id": "arxiv-ai:28d07cfcf2352afeb67d",
+      "url": "https://arxiv.org/abs/2612.02447v1",
+      "created_at": "2026-12-01T18:59:27+00:00",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "text": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents — Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generatio…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 76.9,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 75.0,
+        "recency": 92.0
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "e39ba290cd83a3f7874bb7292afe1fafdd8c6a3329dd22f03d84e12aae47ff08"
+    },
+    {
+      "id": "arxiv-ai:556e055910b609b73122",
+      "url": "https://arxiv.org/abs/2612.02425v1",
+      "created_at": "2026-12-01T18:56:32+00:00",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "text": "Characterizing Latent Reasoning Dynamics in LLMs — Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this high-dimensional spa…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 76.9,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 75.0,
+        "recency": 91.9
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "aa2fc50fe4a2668d01d90d769812487651879a41588838ab72ac2913c33ba096"
+    },
+    {
+      "id": "transformers-releases:b3a2cbf3b0d4c5f22c5c",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "created_at": "2026-12-01T18:05:19+00:00",
+      "title": "Release v5.25.0",
+      "text": "Release v5.25.0 — # Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/ergo) | [Model weights](https://huggingface.co/Amazon-FMR/Ergo) | [Official…",
+      "source_key": "transformers-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Transformers Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 80.8,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 91.7
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "94b0512c7be6550d83046c0e055b7a18fcf6fb9c8665d7554d99cbbea0871d41"
+    },
+    {
+      "id": "vercel-ai-releases:91b21d5c7226681aeafe",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.61",
+      "created_at": "2026-12-01T17:09:34+00:00",
+      "title": "@ai-sdk/zai@3.0.61",
+      "text": "@ai-sdk/zai@3.0.61 — ### Patch Changes - Updated dependencies [f958ef0] - @ai-sdk/provider@4.0.40 - @ai-sdk/provider-utils@5.0.87 - @ai-sdk/openai-compatible@3.0.98",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 80.8,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 91.4
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "03b15509cb006c33f2a0a8dd3a55ec8344213013610d731addba00566168e808"
+    },
+    {
+      "id": "vercel-ai-releases:ea5789d652b00336e45d",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.54",
+      "created_at": "2026-12-01T17:09:31+00:00",
+      "title": "@ai-sdk/xai@5.0.54",
+      "text": "@ai-sdk/xai@5.0.54 — ### Patch Changes - f958ef0: Promote `streamTranscription` (formerly `experimental_streamTranscribe`) and the `TranscriptionModelV4Stream*` provider types to stable, with deprecated experimental aliases for backwards compatibility. - Updated dependencies [f958ef0] - @ai-sdk/provider@4.0.40 - @ai-sdk/provider-utils@5.0.87",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 80.8,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 91.4
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "49f8099f69241d31fe69caddd871d3d4e50b8073d50ed2e913b40a989d42070b"
+    },
+    {
+      "id": "vercel-ai-releases:af0591da6fc77e8aa6ec",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.119",
+      "created_at": "2026-12-01T17:09:25+00:00",
+      "title": "@ai-sdk/workflow@2.0.119",
+      "text": "@ai-sdk/workflow@2.0.119 — ### Patch Changes - 271ccef: perf(workflow): reuse the JSON Schema of tool input schemas across model calls, and add `includeMessagesInToolExecution` to keep the conversation out of tool step inputs - 939f286: perf(workflow): write WorkflowAgent tool results, step boundaries and the finish chunk from steps that run anyway instead of separate steps - 15c6735: perf(workflow): let the workflow runtime start WorkflowAgent model steps early and run them again after a lost execution, and keep one execution's output in t…",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 88.3,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 75.0,
+        "recency": 91.4
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "4d86aa93497a23f98925fb51f1ddfa52c47b031b9ef4f530e0c736f354ca54a5"
+    },
+    {
+      "id": "deepmind-blog:44bff40c9fe9a872e50f",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "created_at": "2026-12-01T17:01:46+00:00",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "text": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source_key": "deepmind-blog",
+      "category_id": "model-progress",
+      "source_label": "Google DeepMind Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方研究",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 75.8,
+      "ranking_components_0_100": {
+        "source_quality": 100.0,
+        "keyword_relevance": 25.0,
+        "recency": 91.4
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "863b08d2f24cbdfd0b20f5a37ef2026566453f1a96fe6e307866eeab3f6f8a30"
+    },
     {
       "id": "huggingface-blog:4429878c784dc5cc2cd1",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
@@ -197,11 +505,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 75.1,
+      "ranking_score_0_100": 73.3,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 25.0,
-        "recency": 93.0
+        "recency": 84.2
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "1af313f609535f66782fd21ca61cfe3999af79d59fe643831c3c19f8c8dfa2e2"
@@ -219,11 +527,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 73.0,
+      "ranking_score_0_100": 71.2,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 92.4
+        "recency": 83.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "f04e993075d84484aee783d4ae44ef6d9f5fc3b8b469b5ddb132e70e8298cc37"
@@ -241,11 +549,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 83.1,
+      "ranking_score_0_100": 81.3,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 50.0,
-        "recency": 90.3
+        "recency": 81.5
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "18361d8c481f77faeaa7288883d6693e0205d6251ffda63784713ad790786e29"
@@ -461,11 +769,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "先核對評測集、基準線與限制；單一榜單分數不能代表全面能力。",
       "next_action": "讀方法與限制段，確認基準、樣本與失敗案例，再決定是否納入你的評測集。",
-      "ranking_score_0_100": 67.1,
+      "ranking_score_0_100": 65.3,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 62.8
+        "recency": 54.1
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "8b4ac4ec43e430840fd76abf4b4e654f8a11d7f60670b60408ee633d47fd9407"
@@ -659,11 +967,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 66.8,
+      "ranking_score_0_100": 63.2,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 61.6
+        "recency": 43.5
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "2c4aa032d1d4c08a43282c29b7f9f4d06506014d5e0295513fca7c432feb77c0"
@@ -857,11 +1165,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 66.5,
+      "ranking_score_0_100": 64.7,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 25.0,
-        "recency": 49.8
+        "recency": 41.1
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "6d821ba4619da6a2ffeae0e311c1c0ee608eb5db392fde9e81b159340ae5de75"
@@ -1363,11 +1671,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 66.9,
+      "ranking_score_0_100": 65.2,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 50.0,
-        "recency": 14.7
+        "recency": 6.0
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "56a29fd1cc56dd29040c228967ed28ba5303beb25c029750664627b3c1c641dd"
@@ -29434,6 +29742,88 @@
         }
       ],
       "run_hash": "bec4d333ba84bcc28ce4389da5d9fd2e6cc4e4063d0293ca60ca0942f0b8bbea"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T21:59:48+00:00",
+      "revision": 1,
+      "supersedes_generated_at": null,
+      "previous_run_hash": "bec4d333ba84bcc28ce4389da5d9fd2e6cc4e4063d0293ca60ca0942f0b8bbea",
+      "lead_brief_id": "brief-engineering-methods",
+      "briefs": [
+        {
+          "category_id": "ai-application-monetization",
+          "theme_id": "enterprise-proof",
+          "headline": "企業 AI 的瓶頸不是需求，而是把展示轉成可稽核的生產成果",
+          "standfirst": "客戶案例與產品宣布只能證明興趣；能否持續付費，取決於流程成果、治理成本與實際採用深度。",
+          "common_interpretation": "大型客戶名稱、員工覆蓋數與新方案常被當成商業化已被驗證。",
+          "variant_view": "部署廣度不等於使用深度，節省時間也不等於可認列收入；缺少續約與單位經濟時應把它視為領先訊號。",
+          "second_order_effect": "採用擴大後，真正限制毛利與黏著度的可能是人工覆核、資料治理與例外處理，而非模型推理本身。",
+          "practical_readthrough": "閱讀客戶案例時拆成四欄：使用者數、每週使用頻率、可重現成果、付費或續約證據；缺哪一欄就標未知。",
+          "falsifier": "若後續揭露顯示高續約、使用頻率上升且單位成本下降，部署廣度就可能確實轉成可持續商業化。",
+          "evidence_refs": [
+            {
+              "item_id": "openai-news:c342853d324ffd162b14",
+              "item_integrity_hash": "18361d8c481f77faeaa7288883d6693e0205d6251ffda63784713ad790786e29"
+            },
+            {
+              "item_id": "google-ai-blog:0d108e7b71c406494d2f",
+              "item_integrity_hash": "6d821ba4619da6a2ffeae0e311c1c0ee608eb5db392fde9e81b159340ae5de75"
+            }
+          ],
+          "brief_hash": "defac552f160bb9b8d8b4737bbdc412aa6b2c0fad171f19dbcbf1ba754fe3a6c"
+        },
+        {
+          "category_id": "engineering-methods",
+          "theme_id": "agent-verifiability",
+          "headline": "代理工程正在從功能競賽，轉向可驗證性競賽",
+          "standfirst": "能否重現、定位失敗並量測端到端完成率，會比增加更多工具呼叫更快改善正式環境可靠性。",
+          "common_interpretation": "新框架常以更多代理能力、工具與基準分數作為進步證據。",
+          "variant_view": "沒有可重播軌跡、失敗分類與固定評測集，功能越多只會讓不可預測面積變大。",
+          "second_order_effect": "可觀測性與評測資料會逐漸成為代理系統的護城河，因為它們保存了組織自己的失敗分布。",
+          "practical_readthrough": "先建立十個固定真實任務與失敗分類，再比較框架；沒有同一組回歸證據就不升級。",
+          "falsifier": "若增加工具與自治步驟後，固定任務完成率上升且人工接手與事故率沒有惡化，功能擴張才算被驗證。",
+          "evidence_refs": [
+            {
+              "item_id": "nvidia-developer:c874fa3a7bd8a0d08d34",
+              "item_integrity_hash": "b5f33c6ec7f179cc190608b5f014a9f0b0eda838e87fd38b861ff3e1f4b57efa"
+            },
+            {
+              "item_id": "vercel-ai-releases:af0591da6fc77e8aa6ec",
+              "item_integrity_hash": "4d86aa93497a23f98925fb51f1ddfa52c47b031b9ef4f530e0c736f354ca54a5"
+            },
+            {
+              "item_id": "transformers-releases:b3a2cbf3b0d4c5f22c5c",
+              "item_integrity_hash": "94b0512c7be6550d83046c0e055b7a18fcf6fb9c8665d7554d99cbbea0871d41"
+            }
+          ],
+          "brief_hash": "0741ea9cd7cc170259f11bfef2010e00e4c6c5952885a8465aef0ed79facd64e"
+        },
+        {
+          "category_id": "model-progress",
+          "theme_id": "benchmark-to-reliability",
+          "headline": "榜單上的進步，仍要經過真實任務可靠性這一關",
+          "standfirst": "評測分數能指出能力方向，卻不能自動涵蓋資料污染、工具失敗、長任務漂移與你的工作分布。",
+          "common_interpretation": "新基準或更高分數常被視為模型能力已全面提升。",
+          "variant_view": "真正可用的進步是失敗分布改變，而不只是平均分上升；尤其要看最差案例與重試成本。",
+          "second_order_effect": "企業會更依賴自有評測集，公開榜單對採購與模型路由的決定力可能下降。",
+          "practical_readthrough": "從研究中只取一個可驗證假說，放進自己的固定任務集；同時保存失敗案例，不用單一平均分做結論。",
+          "falsifier": "若公開基準提升能在多個獨立真實任務集穩定重現，且尾端失敗同步下降，榜單才可作為較強代理指標。",
+          "evidence_refs": [
+            {
+              "item_id": "arxiv-ai:6cdaf33fbee0f43d4871",
+              "item_integrity_hash": "b4da03578234df0f9168ce009abf0b3d912b5ce1e173a95852bae19f57007fa9"
+            },
+            {
+              "item_id": "huggingface-blog:a734da9d3a1d876054f8",
+              "item_integrity_hash": "8b4ac4ec43e430840fd76abf4b4e654f8a11d7f60670b60408ee633d47fd9407"
+            }
+          ],
+          "brief_hash": "926500213d732d016467cddd16541169e5703f1652671cb55e3d16aa77b2c727"
+        }
+      ],
+      "run_hash": "c0c104fa1abe3634af047c004f295a137850bbb599db7061a5d05c479d0b2dd9"
     }
   ]
 }
