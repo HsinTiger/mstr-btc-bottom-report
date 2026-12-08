@@ -1,13 +1,145 @@
 {
   "schema": 2,
   "integrity_contract": "source_content_v1",
-  "updated_at": "2026-12-07T08:54:22+00:00",
-  "last_attempt_at": "2026-12-07T08:54:22+00:00",
-  "last_successful_fetch_at": "2026-12-07T08:54:22+00:00",
+  "updated_at": "2026-12-08T11:14:46+00:00",
+  "last_attempt_at": "2026-12-08T11:14:46+00:00",
+  "last_successful_fetch_at": "2026-12-08T11:14:46+00:00",
   "quality": {
     "status": "degraded"
   },
   "items": [
+    {
+      "id": "vllm-releases:63cc90e121952431e31d",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "created_at": "2026-12-08T11:07:57+00:00",
+      "title": "v0.35.0",
+      "text": "v0.35.0 — # v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 M…",
+      "source_key": "vllm-releases",
+      "category_id": "engineering-methods",
+      "source_label": "vLLM Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 82.5,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 100.0
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae"
+    },
+    {
+      "id": "nvidia-developer:da3414a9602a319dd04e",
+      "url": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
+      "created_at": "2026-12-07T22:00:28+00:00",
+      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
+      "text": "Build Tool-Calling Parsers in Rust with AI Agents — A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received...",
+      "source_key": "nvidia-developer",
+      "category_id": "engineering-methods",
+      "source_label": "NVIDIA Developer Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方工程",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 82.7,
+      "ranking_components_0_100": {
+        "source_quality": 97.0,
+        "keyword_relevance": 50.0,
+        "recency": 96.1
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "76263a059340abd41635408df26c2406d058b1a8c791eda2306add9fd64c5bc4"
+    },
+    {
+      "id": "arxiv-ai:7adec24a5f674cdcb121",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "created_at": "2026-12-07T18:59:56+00:00",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "text": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders — Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We fi…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 70.0,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 50.0,
+        "recency": 95.2
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "6e4dba8e2e4d18a05061008c63aeb3e7e1ab97d7e2ca77e02873b59963b9f5fd"
+    },
+    {
+      "id": "arxiv-ai:cab7a17da0a7e08bfbcb",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "created_at": "2026-12-07T18:59:56+00:00",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "text": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction — On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, re…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 70.0,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 50.0,
+        "recency": 95.2
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "f9b7a5f4ea10900f6869b5cbf4e1fdcdb48f75a81a0d5a54c8fb954dd21afbaf"
+    },
+    {
+      "id": "arxiv-ai:ff1d12592b29ee66f165",
+      "url": "https://arxiv.org/abs/2612.11691v1",
+      "created_at": "2026-12-07T18:54:29+00:00",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "text": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own — When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training pr…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 85.0,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 100.0,
+        "recency": 95.1
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "e2eb26e6101f512d11ed340268bc4287646e14c875716e47d847c46fe4c09e86"
+    },
+    {
+      "id": "transformers-releases:d8e657b2dcb0d0d273a3",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "created_at": "2026-12-07T17:05:26+00:00",
+      "title": "Release v5.27.0",
+      "text": "Release v5.27.0 — # Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timesta…",
+      "source_key": "transformers-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Transformers Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 81.4,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 94.6
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "f5406ed080d943e122deb6092ee438c0ccd43367ece909ecd8dfefc215b96567"
+    },
     {
       "id": "cursor-changelog:e905cdda43e51be50f06",
       "url": "https://cursor.com/changelog/multiplayer-slack",
@@ -21,11 +153,11 @@
       "source_tier": "官方產品",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 82.5,
+      "ranking_score_0_100": 80.9,
       "ranking_components_0_100": {
         "source_quality": 96.0,
         "keyword_relevance": 50.0,
-        "recency": 97.3
+        "recency": 89.5
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
@@ -43,11 +175,11 @@
       "source_tier": "官方開源專案",
       "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
       "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "ranking_score_0_100": 79.0,
+      "ranking_score_0_100": 77.4,
       "ranking_components_0_100": {
         "source_quality": 95.0,
         "keyword_relevance": 50.0,
-        "recency": 82.5
+        "recency": 74.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "d33edff6602278a2273f3f6f92205eb9946c55c5d180362746c8537bfc5b33b2"
@@ -65,11 +197,11 @@
       "source_tier": "官方開源專案",
       "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
       "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "ranking_score_0_100": 79.0,
+      "ranking_score_0_100": 77.4,
       "ranking_components_0_100": {
         "source_quality": 95.0,
         "keyword_relevance": 50.0,
-        "recency": 82.5
+        "recency": 74.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "78d365c126678e06f8953167a4c9f3b706e5b69373cbc8e0318db714e96e4d7d"
@@ -87,11 +219,11 @@
       "source_tier": "官方開源專案",
       "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
       "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "ranking_score_0_100": 86.5,
+      "ranking_score_0_100": 84.9,
       "ranking_components_0_100": {
         "source_quality": 95.0,
         "keyword_relevance": 75.0,
-        "recency": 82.5
+        "recency": 74.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "bda35a0dc58d8dc2e119d751683d49f1f6f41bde90d80e24b38d1960b193e5a1"
@@ -109,11 +241,11 @@
       "source_tier": "官方工程",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 80.0,
+      "ranking_score_0_100": 78.4,
       "ranking_components_0_100": {
         "source_quality": 97.0,
         "keyword_relevance": 50.0,
-        "recency": 82.3
+        "recency": 74.4
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "1a38d2b7cb53a7ed82a07fd752f74a15529f597e85cb208f04eed84c017bd479"
@@ -197,11 +329,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 81.1,
+      "ranking_score_0_100": 79.6,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 50.0,
-        "recency": 80.7
+        "recency": 72.8
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "bb2ee706ac0bbd14921064d4afa50e7c87256c6c0827aa77fa1f28b77570c969"
@@ -219,11 +351,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 70.6,
+      "ranking_score_0_100": 69.0,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 80.5
+        "recency": 72.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "1468319dfbfc04ae51262b01b5c640aacd56185205c4c95c7521f8d3a946a83f"
@@ -373,11 +505,11 @@
       "source_tier": "官方工程",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 78.4,
+      "ranking_score_0_100": 76.8,
       "ranking_components_0_100": {
         "source_quality": 97.0,
         "keyword_relevance": 50.0,
-        "recency": 74.4
+        "recency": 66.6
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "f6782245c23ac8b19421220fb9b6f432eadb1f0618173f3498fb4f45eb027f8a"
@@ -439,11 +571,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 78.8,
+      "ranking_score_0_100": 77.3,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 50.0,
-        "recency": 74.1
+        "recency": 66.3
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "c9410f03c73bfa075cac1482099f0e7e773c2a125f5b0166e7cd83a83a29d411"
@@ -461,11 +593,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 69.2,
+      "ranking_score_0_100": 67.6,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 73.5
+        "recency": 65.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "deccf21ad819941930868c70f4d8aac8b42fae5c9ae0c3e63812f5b4910d2323"
@@ -483,11 +615,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 79.6,
+      "ranking_score_0_100": 78.0,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 50.0,
-        "recency": 72.9
+        "recency": 65.1
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "091bcab47634cb84d5e663241103ce2de0d588958974dbcdeaf4d88f2136720f"
@@ -703,11 +835,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 92.3,
+      "ranking_score_0_100": 90.8,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 100.0,
-        "recency": 61.6
+        "recency": 53.8
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "e2c9ff2bb6f5657dcdedf7634d5b655287a08b56c48d3969f6bf9cc302f093c7"
@@ -879,11 +1011,11 @@
       "source_tier": "官方研究",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 69.4,
+      "ranking_score_0_100": 67.8,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 25.0,
-        "recency": 59.6
+        "recency": 51.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "863b08d2f24cbdfd0b20f5a37ef2026566453f1a96fe6e307866eeab3f6f8a30"
@@ -1077,11 +1209,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 67.0,
+      "ranking_score_0_100": 65.4,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 25.0,
-        "recency": 52.4
+        "recency": 44.6
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "1af313f609535f66782fd21ca61cfe3999af79d59fe643831c3c19f8c8dfa2e2"
@@ -1099,11 +1231,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 64.9,
+      "ranking_score_0_100": 63.3,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 51.9
+        "recency": 44.0
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "f04e993075d84484aee783d4ae44ef6d9f5fc3b8b469b5ddb132e70e8298cc37"
@@ -1737,11 +1869,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 58.4,
+      "ranking_score_0_100": 56.8,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 25.0,
-        "recency": 9.3
+        "recency": 1.4
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "6d821ba4619da6a2ffeae0e311c1c0ee608eb5db392fde9e81b159340ae5de75"
@@ -30716,6 +30848,88 @@
         }
       ],
       "run_hash": "fef32053c1f6aee9096edca385563210fd650d011b772bb756fb504e41556991"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T11:14:46+00:00",
+      "revision": 1,
+      "supersedes_generated_at": null,
+      "previous_run_hash": "fef32053c1f6aee9096edca385563210fd650d011b772bb756fb504e41556991",
+      "lead_brief_id": "brief-ai-application-monetization",
+      "briefs": [
+        {
+          "category_id": "ai-application-monetization",
+          "theme_id": "workflow-distribution",
+          "headline": "AI 正從獨立目的地，變成既有工作流裡的隱形功能",
+          "standfirst": "產品價值不再只看模型多聰明，而要看它能否在不增加切換成本的情況下完成原本就存在的工作。",
+          "common_interpretation": "市場容易把更多入口、整合與代理功能解讀成採用加速。",
+          "variant_view": "真正稀缺的不是再多一個 AI 入口，而是能被量測、被治理、被持續使用的流程結果。",
+          "second_order_effect": "若 AI 被嵌進搜尋、通訊與開發環境，競爭優勢會從單次回答品質，轉向權限、上下文與工作紀錄的累積。",
+          "practical_readthrough": "只挑一條高頻工作流測試，固定記錄完成率、人工接手次數、時間與成本；沒有流程改善就不因新功能而遷移。",
+          "falsifier": "若四週內仍只有功能發布、沒有可重現的使用頻率、完成率或付費證據，這個整合趨勢仍只是分發敘事。",
+          "evidence_refs": [
+            {
+              "item_id": "openai-news:b0b0d8a03e09294cc39e",
+              "item_integrity_hash": "e2c9ff2bb6f5657dcdedf7634d5b655287a08b56c48d3969f6bf9cc302f093c7"
+            },
+            {
+              "item_id": "cursor-changelog:e905cdda43e51be50f06",
+              "item_integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
+            },
+            {
+              "item_id": "google-ai-blog:75e5dd0c4a7c72c11966",
+              "item_integrity_hash": "c9410f03c73bfa075cac1482099f0e7e773c2a125f5b0166e7cd83a83a29d411"
+            }
+          ],
+          "brief_hash": "eafa9b747d4e9fba1d03cda5632858c81604eb788d93d6239424de158fe35340"
+        },
+        {
+          "category_id": "engineering-methods",
+          "theme_id": "release-velocity-debt",
+          "headline": "AI 框架更新越快，版本選擇本身越像一項風險管理工作",
+          "standfirst": "發布頻率帶來能力，也帶來相容性、行為漂移與維運負債；最新版本不必然是正式環境的最佳版本。",
+          "common_interpretation": "密集發布通常被視為生態活力與產品成熟速度。",
+          "variant_view": "對正式工作流而言，可重現與可回滾可能比追上最新功能更有價值。",
+          "second_order_effect": "穩定介面、版本釘選與遷移工具會成為框架競爭的重要部分，而不只是附屬文件。",
+          "practical_readthrough": "把升級分成破壞性變更、效能、品質與安全四張檢查表；隔離 canary 通過後才更新鎖檔。",
+          "falsifier": "若新版在固定回歸集全面改善且沒有遷移、回滾與行為漂移成本，追新造成的維運負債才被證偽。",
+          "evidence_refs": [
+            {
+              "item_id": "transformers-releases:d8e657b2dcb0d0d273a3",
+              "item_integrity_hash": "f5406ed080d943e122deb6092ee438c0ccd43367ece909ecd8dfefc215b96567"
+            },
+            {
+              "item_id": "vercel-ai-releases:ebd5363d5adb33fd29cd",
+              "item_integrity_hash": "bda35a0dc58d8dc2e119d751683d49f1f6f41bde90d80e24b38d1960b193e5a1"
+            },
+            {
+              "item_id": "vllm-releases:63cc90e121952431e31d",
+              "item_integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae"
+            }
+          ],
+          "brief_hash": "5dfe86d20733386c8ad7db6f4e1f0c78f70b868cdd665e9e968b6c9f2ba89c0a"
+        },
+        {
+          "category_id": "model-progress",
+          "theme_id": "benchmark-to-reliability",
+          "headline": "榜單上的進步，仍要經過真實任務可靠性這一關",
+          "standfirst": "評測分數能指出能力方向，卻不能自動涵蓋資料污染、工具失敗、長任務漂移與你的工作分布。",
+          "common_interpretation": "新基準或更高分數常被視為模型能力已全面提升。",
+          "variant_view": "真正可用的進步是失敗分布改變，而不只是平均分上升；尤其要看最差案例與重試成本。",
+          "second_order_effect": "企業會更依賴自有評測集，公開榜單對採購與模型路由的決定力可能下降。",
+          "practical_readthrough": "從研究中只取一個可驗證假說，放進自己的固定任務集；同時保存失敗案例，不用單一平均分做結論。",
+          "falsifier": "若公開基準提升能在多個獨立真實任務集穩定重現，且尾端失敗同步下降，榜單才可作為較強代理指標。",
+          "evidence_refs": [
+            {
+              "item_id": "arxiv-ai:ff1d12592b29ee66f165",
+              "item_integrity_hash": "e2eb26e6101f512d11ed340268bc4287646e14c875716e47d847c46fe4c09e86"
+            }
+          ],
+          "brief_hash": "c1ded6c032a42202a9b2f25230d3ea5c6078991588d517e33562ea9a30e7b74e"
+        }
+      ],
+      "run_hash": "b9a2ad99b7b76e16d9d114d3a00c3c84c97f43809d5c30e7bdf843d6461bc57a"
     }
   ]
 }
