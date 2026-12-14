@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-13T13:50:38+00:00",
+  "generated_at": "2026-12-14T14:51:53+00:00",
   "window_hours": 336,
   "quality": {
     "status": "degraded",
@@ -8,7 +8,8 @@
     "execution_gate_eligible": false,
     "failures": [],
     "degradations": [
-      "Google DeepMind Blog：not well-formed (invalid token): line 1, column 0"
+      "Google DeepMind Blog：not well-formed (invalid token): line 1, column 0",
+      "機構觀點跨來源證據不足：模型進展。"
     ],
     "method": "official RSS/Atom + official GitHub releases + arXiv preprints; source diversity cap; deterministic topic-context synthesis with explicit editorial-hypothesis boundary"
   },
@@ -19,7 +20,7 @@
     "successful_sources": 9,
     "failed_sources": 1,
     "editorial_briefs": 3,
-    "editorial_pass": 3
+    "editorial_pass": 2
   },
   "source_checks": [
     {
@@ -28,10 +29,10 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 1459,
-      "eligible_items": 17
+      "eligible_items": 16
     },
     {
       "source_key": "google-ai-blog",
@@ -39,7 +40,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 4
@@ -50,7 +51,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://www.cursor.com/changelog/rss.xml",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 50,
       "eligible_items": 1
@@ -61,7 +62,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vercel/ai/releases?per_page=8",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 8
@@ -72,7 +73,7 @@
       "source_type": "official_feed",
       "category_id": "engineering-methods",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 100,
       "eligible_items": 23
@@ -83,7 +84,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=8",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 1
@@ -94,7 +95,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=8",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 5
@@ -105,7 +106,7 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "fail",
       "raw_items": 0,
       "eligible_items": 0,
@@ -117,7 +118,7 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 937,
       "eligible_items": 7
@@ -128,14 +129,14 @@
       "source_type": "preprint_feed",
       "category_id": "model-progress",
       "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-12-13T13:50:38+00:00",
+      "checked_at": "2026-12-14T14:51:53+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 20
     }
   ],
   "editorial_digest": {
-    "status": "pass",
+    "status": "degraded",
     "lead_brief_id": "brief-engineering-methods",
     "briefs": [
       {
@@ -164,7 +165,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-02T00:00:00+00:00",
             "url": "https://openai.com/business/customer-stories/momentic",
-            "ranking_score_0_100": 83.5,
+            "ranking_score_0_100": 82.0,
             "source_excerpt": "Momentic builds software tests that adapt as products change — Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
             "matched_terms": [
               "agent"
@@ -180,7 +181,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-07T00:00:00+00:00",
             "url": "https://cursor.com/changelog/multiplayer-slack",
-            "ranking_score_0_100": 73.6,
+            "ranking_score_0_100": 72.1,
             "source_excerpt": "Multiplayer Agents Everywhere you Work — Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
             "matched_terms": [
               "agent"
@@ -196,7 +197,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-09T22:30:00+00:00",
             "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-            "ranking_score_0_100": 71.3,
+            "ranking_score_0_100": 69.8,
             "source_excerpt": "Try your Google AI Ultra plan in eligible coding agents — Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
             "matched_terms": [
               "agent"
@@ -235,7 +236,7 @@
             "source_type": "github_release",
             "created_at": "2026-12-12T03:01:32+00:00",
             "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.69",
-            "ranking_score_0_100": 80.4,
+            "ranking_score_0_100": 78.9,
             "source_excerpt": "@ai-sdk/zai@3.0.69 — ### Patch Changes - Updated dependencies [9ac8756] - @ai-sdk/provider-utils@5.0.92 - @ai-sdk/openai-compatible@3.0.105",
             "matched_terms": [
               "sdk"
@@ -251,7 +252,7 @@
             "source_type": "github_release",
             "created_at": "2026-12-11T15:38:15+00:00",
             "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-            "ranking_score_0_100": 79.7,
+            "ranking_score_0_100": 78.3,
             "source_excerpt": "Patch release v5.27.1 — # Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the at…",
             "matched_terms": [
               "release"
@@ -267,7 +268,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-10T02:37:41+00:00",
             "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
-            "ranking_score_0_100": 78.5,
+            "ranking_score_0_100": 77.1,
             "source_excerpt": "Solve NCCL Communication Issues Faster with Runtime Diagnostics — The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
             "matched_terms": [
               "library"
@@ -284,57 +285,40 @@
         "id": "brief-model-progress",
         "category_id": "model-progress",
         "category_title": "模型進展",
-        "status": "pass",
-        "theme_id": "efficient-learning",
+        "status": "degraded",
+        "theme_id": "benchmark-to-reliability",
         "kicker": "模型進展",
-        "headline": "模型研究正把問題從『更大』改寫成『怎樣學得更有效』",
-        "standfirst": "資料設計、訓練方法與推理結構若能提高樣本效率，可能比單純擴大參數更影響下一階段成本與能力。",
-        "lede": "今日可回查的共同訊號來自 arXiv cs.AI 最新研究 的「MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search」，以及 Hugging Face Blog 的「The Open Data Behind Nemotron Models」。它們只證明相關主題同時出現，不代表來源認同本站假說。",
-        "common_interpretation": "新架構或訓練方法常以更高能力或更低計算量作為主要賣點。",
-        "variant_view": "研究價值要看是否跨資料集、跨規模與跨實作重現；單篇預印本只能提供假說，不能提供結論。",
-        "second_order_effect": "若效率方法可重現，中型團隊會得到更多客製化空間，模型差異也可能從規模轉向資料與後訓練。",
-        "practical_readthrough": "先確認程式碼、資料與消融實驗，再決定是否值得最小重現；缺任一項就維持研究觀察。",
-        "falsifier": "若獨立團隊無法重現，或改善只存在於單一設定，效率優勢就不能外推到實際模型開發。",
-        "evidence_source_count": 2,
-        "matched_term_count": 3,
+        "headline": "榜單上的進步，仍要經過真實任務可靠性這一關",
+        "standfirst": "評測分數能指出能力方向，卻不能自動涵蓋資料污染、工具失敗、長任務漂移與你的工作分布。",
+        "lede": "今日只有 arXiv cs.AI 最新研究 的「HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering」命中此主題；不宣稱形成跨來源訊號。",
+        "common_interpretation": "新基準或更高分數常被視為模型能力已全面提升。",
+        "variant_view": "真正可用的進步是失敗分布改變，而不只是平均分上升；尤其要看最差案例與重試成本。",
+        "second_order_effect": "企業會更依賴自有評測集，公開榜單對採購與模型路由的決定力可能下降。",
+        "practical_readthrough": "從研究中只取一個可驗證假說，放進自己的固定任務集；同時保存失敗案例，不用單一平均分做結論。",
+        "falsifier": "若公開基準提升能在多個獨立真實任務集穩定重現，且尾端失敗同步下降，榜單才可作為較強代理指標。",
+        "evidence_source_count": 1,
+        "matched_term_count": 1,
         "evidence": [
           {
-            "item_id": "arxiv-ai:65b5c945ef50aef8e1c0",
-            "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+            "item_id": "arxiv-ai:a2049286c38e23325502",
+            "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
             "source_key": "arxiv-ai",
             "source_label": "arXiv cs.AI 最新研究",
             "source_type": "preprint_feed",
-            "created_at": "2026-12-10T18:59:59+00:00",
-            "url": "https://arxiv.org/abs/2612.17347v1",
+            "created_at": "2026-12-11T18:56:09+00:00",
+            "url": "https://arxiv.org/abs/2612.19018v1",
             "ranking_score_0_100": 82.0,
-            "source_excerpt": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search — Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after…",
+            "source_excerpt": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering — Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems de…",
             "matched_terms": [
-              "multimodal",
-              "data"
+              "reasoning"
             ],
-            "item_integrity_hash": "2cafd6ecac56731b3709491a79a587ef6333731e55f7c103f9450a845a0477a6",
-            "relationship": "topic_context_not_endorsement"
-          },
-          {
-            "item_id": "huggingface-blog:413991a54afca56ae059",
-            "title": "The Open Data Behind Nemotron Models",
-            "source_key": "huggingface-blog",
-            "source_label": "Hugging Face Blog",
-            "source_type": "official_feed",
-            "created_at": "2026-12-10T19:15:09+00:00",
-            "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-            "ranking_score_0_100": 70.5,
-            "source_excerpt": "The Open Data Behind Nemotron Models",
-            "matched_terms": [
-              "data"
-            ],
-            "item_integrity_hash": "ee3fca0f1e739140de6f23794c3596d523adc28e9ee506b26f7647d107af899c",
+            "item_integrity_hash": "83f1cb01962fa0445ccb9506a238730ba068560c7189779748e14e9448ceba6b",
             "relationship": "topic_context_not_endorsement"
           }
         ],
         "editorial_scope": "editorial_hypothesis_not_source_claim",
-        "novelty_status": "unchanged",
-        "what_changed": "主軸與核心證據未變；今日不製造新故事，保留上一個不同日期的判斷。"
+        "novelty_status": "changed",
+        "what_changed": "主軸由「模型研究正把問題從『更大』改寫成『怎樣學得更有效』」轉為「榜單上的進步，仍要經過真實任務可靠性這一關」。"
       }
     ],
     "policy_hash": "5db2848411307593482a8173e92b8ab1fb3b537a6dccb00938ccb0982ce5f63c",
@@ -356,11 +340,11 @@
       "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/"
     },
     {
-      "item_id": "arxiv-ai:6665c010f00a37475a82",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "item_id": "arxiv-ai:a2049286c38e23325502",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
       "action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
       "source_label": "arXiv cs.AI 最新研究",
-      "url": "https://arxiv.org/abs/2612.17333v1"
+      "url": "https://arxiv.org/abs/2612.19018v1"
     }
   ],
   "categories": [
@@ -388,11 +372,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 83.5,
+          "ranking_score_0_100": 82.0,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 100.0,
-            "recency": 17.3
+            "recency": 9.9
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "e2c9ff2bb6f5657dcdedf7634d5b655287a08b56c48d3969f6bf9cc302f093c7"
@@ -410,11 +394,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 79.0,
+          "ranking_score_0_100": 77.5,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 50.0,
-            "recency": 70.0
+            "recency": 62.5
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "c1cf20e470a61a65dc27f1c97226a3de358e1ade3643421e5970aaa240fdea88"
@@ -432,11 +416,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 78.1,
+          "ranking_score_0_100": 76.6,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 50.0,
-            "recency": 65.5
+            "recency": 58.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "4b1ba06811b1c495eec61645674198cc82b646655ce5d233d8dbae0d05eff281"
@@ -454,11 +438,11 @@
           "source_tier": "官方產品",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 73.6,
+          "ranking_score_0_100": 72.1,
           "ranking_components_0_100": {
             "source_quality": 96.0,
             "keyword_relevance": 50.0,
-            "recency": 53.0
+            "recency": 45.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
@@ -476,11 +460,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 72.4,
+          "ranking_score_0_100": 70.9,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 79.5
+            "recency": 72.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "206cc0a59e76da7a6111c85955f3fde3ae8bce50987d55ea609c1c9684e52dd9"
@@ -498,11 +482,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 71.3,
+          "ranking_score_0_100": 69.8,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 74.0
+            "recency": 66.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "9f0abc9582a82b2cf39830a480840035019069b54c0b38f029b75bd9b1c8b047"
@@ -520,11 +504,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 70.0,
+          "ranking_score_0_100": 68.5,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 50.0,
-            "recency": 29.8
+            "recency": 22.4
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "c9410f03c73bfa075cac1482099f0e7e773c2a125f5b0166e7cd83a83a29d411"
@@ -556,11 +540,11 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 84.2,
+          "ranking_score_0_100": 82.7,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 75.0,
-            "recency": 65.8
+            "recency": 58.4
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "6d8cf106285d90e77ee79e5c940cb5c76e48c90d727c9ff74747800f3df9628a"
@@ -578,11 +562,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.4,
+          "ranking_score_0_100": 78.9,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 89.6
+            "recency": 82.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "a215b524fdd0314bedc560db991f729128c12b8592d3d2735c02f129afb58447"
@@ -600,11 +584,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.4,
+          "ranking_score_0_100": 78.9,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 89.6
+            "recency": 82.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "a1b9e41a6f6c09644ad9eca814746c52d2f36f0a538113d1e5f989d7600ae5c4"
@@ -622,11 +606,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.4,
+          "ranking_score_0_100": 78.9,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 89.6
+            "recency": 82.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "5d39b51d3230b802dec4aab1d67d609511cd69af09e7efe69115dd49947182be"
@@ -644,11 +628,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 79.7,
+          "ranking_score_0_100": 78.3,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 86.2
+            "recency": 78.8
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7"
@@ -666,11 +650,11 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 78.5,
+          "ranking_score_0_100": 77.1,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 75.2
+            "recency": 67.8
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "021e70998266659d78c829b40fbd8a8165293fc67fafef971f188a008a7dd633"
@@ -688,11 +672,11 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 75.4,
+          "ranking_score_0_100": 73.9,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 59.6
+            "recency": 52.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "76263a059340abd41635408df26c2406d058b1a8c791eda2306add9fd64c5bc4"
@@ -710,11 +694,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 75.2,
+          "ranking_score_0_100": 73.7,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 63.5
+            "recency": 56.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae"
@@ -733,11 +717,11 @@
       ],
       "items": [
         {
-          "id": "arxiv-ai:65b5c945ef50aef8e1c0",
-          "url": "https://arxiv.org/abs/2612.17347v1",
-          "created_at": "2026-12-10T18:59:59+00:00",
-          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-          "text": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search — Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to cap…",
+          "id": "arxiv-ai:a2049286c38e23325502",
+          "url": "https://arxiv.org/abs/2612.19018v1",
+          "created_at": "2026-12-11T18:56:09+00:00",
+          "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+          "text": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering — Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but…",
           "source_key": "arxiv-ai",
           "category_id": "model-progress",
           "source_label": "arXiv cs.AI 最新研究",
@@ -749,17 +733,17 @@
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 100.0,
-            "recency": 80.1
+            "recency": 79.8
           },
           "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "2cafd6ecac56731b3709491a79a587ef6333731e55f7c103f9450a845a0477a6"
+          "integrity_hash": "83f1cb01962fa0445ccb9506a238730ba068560c7189779748e14e9448ceba6b"
         },
         {
-          "id": "arxiv-ai:6665c010f00a37475a82",
-          "url": "https://arxiv.org/abs/2612.17333v1",
-          "created_at": "2026-12-10T18:59:30+00:00",
-          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-          "text": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? — AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and…",
+          "id": "arxiv-ai:26cac4bf15770258de95",
+          "url": "https://arxiv.org/abs/2612.19034v1",
+          "created_at": "2026-12-11T18:59:41+00:00",
+          "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+          "text": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation — Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtas…",
           "source_key": "arxiv-ai",
           "category_id": "model-progress",
           "source_label": "arXiv cs.AI 最新研究",
@@ -767,36 +751,14 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 82.0,
+          "ranking_score_0_100": 74.5,
           "ranking_components_0_100": {
             "source_quality": 72.0,
-            "keyword_relevance": 100.0,
-            "recency": 80.1
+            "keyword_relevance": 75.0,
+            "recency": 79.8
           },
           "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "266d0ef841dd3f0278d94e1d8bbbf18b859fc89f333aad9d44f2e8d37fe3ec6e"
-        },
-        {
-          "id": "arxiv-ai:e73322ae733a84062ed3",
-          "url": "https://arxiv.org/abs/2612.17319v1",
-          "created_at": "2026-12-10T18:57:36+00:00",
-          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-          "text": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models — On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathca…",
-          "source_key": "arxiv-ai",
-          "category_id": "model-progress",
-          "source_label": "arXiv cs.AI 最新研究",
-          "source_type": "preprint_feed",
-          "source_tier": "未同儕審查研究",
-          "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
-          "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 82.0,
-          "ranking_components_0_100": {
-            "source_quality": 72.0,
-            "keyword_relevance": 100.0,
-            "recency": 80.1
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "d95c7bdd9e24ab0962ef42acfe9955067bd29a8431a7fa9272a1a65b66c5df7e"
+          "integrity_hash": "bf66588260830a547f4dfa8099f0948b55c8398e55f8257b939aa582401554e4"
         },
         {
           "id": "huggingface-blog:413991a54afca56ae059",
@@ -811,11 +773,11 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 70.5,
+          "ranking_score_0_100": 69.0,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 80.2
+            "recency": 72.7
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "ee3fca0f1e739140de6f23794c3596d523adc28e9ee506b26f7647d107af899c"
@@ -833,11 +795,11 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 70.3,
+          "ranking_score_0_100": 68.8,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 78.9
+            "recency": 71.5
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "d512df6525592d7533304514701c19825ffffe361a229857f5a95be9f2774890"
@@ -855,14 +817,36 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 69.4,
+          "ranking_score_0_100": 67.9,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 74.5
+            "recency": 67.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "2c677ad2b713a259aa064c49e8a9cf80a308146a1a8ce83e92d471e9dd1a30fa"
+        },
+        {
+          "id": "arxiv-ai:799c73e5162d9e2bada3",
+          "url": "https://arxiv.org/abs/2612.19037v1",
+          "created_at": "2026-12-11T18:59:57+00:00",
+          "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+          "text": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images — Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds…",
+          "source_key": "arxiv-ai",
+          "category_id": "model-progress",
+          "source_label": "arXiv cs.AI 最新研究",
+          "source_type": "preprint_feed",
+          "source_tier": "未同儕審查研究",
+          "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+          "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+          "ranking_score_0_100": 67.0,
+          "ranking_components_0_100": {
+            "source_quality": 72.0,
+            "keyword_relevance": 50.0,
+            "recency": 79.8
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "52ec257db4a2cc67c4878f6c0cce3613b73d7d3e0c5aa13225e9766ed8a11c07"
         }
       ]
     }
