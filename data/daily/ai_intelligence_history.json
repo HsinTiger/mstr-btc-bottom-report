@@ -1,13 +1,211 @@
 {
   "schema": 2,
   "integrity_contract": "source_content_v1",
-  "updated_at": "2026-12-17T06:33:27+00:00",
-  "last_attempt_at": "2026-12-17T06:33:27+00:00",
-  "last_successful_fetch_at": "2026-12-17T06:33:27+00:00",
+  "updated_at": "2026-12-18T05:52:47+00:00",
+  "last_attempt_at": "2026-12-18T05:52:47+00:00",
+  "last_successful_fetch_at": "2026-12-18T05:52:47+00:00",
   "quality": {
     "status": "degraded"
   },
   "items": [
+    {
+      "id": "vercel-ai-releases:f5256055691563a9b26a",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14",
+      "created_at": "2026-12-17T22:59:03+00:00",
+      "title": "ai@7.1.14",
+      "text": "ai@7.1.14 — ### Patch Changes - 808ed47: refactor(ai): deduplicate provider and tool metadata handling in `toUIMessageChunk` - d4d07c1: perf(ai): decouple runtime schema validation from JSON Schema converters and drop `zodSchema()` wrapper on internal UI Mini validators, reducing `DefaultChatTransport` / `WebSocketChatTransport` browser bundles by ~38 KiB - 85e5691: fix(ai): avoid re-entrant `pipeTo` abort during early `fullStream` cancellation on Node.js 26.15.1+ - 94e47c0: fix(ai): prevent a circular import when loading `De…",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 82.1,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 97.9
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "95819fbf31965d3dfc70d2fe27629a45b1c36afa19869348570003513e2806fb"
+    },
+    {
+      "id": "arxiv-ai:993d4c4eddd38aba5072",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "created_at": "2026-12-17T18:59:57+00:00",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "text": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring — Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anc…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 70.4,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 50.0,
+        "recency": 96.8
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "bc8e7617e9b75b33a7a3e0caa03b2b722de4e63c1173e2192680a344b1020314"
+    },
+    {
+      "id": "arxiv-ai:7cf516c9232d4dcbc4f0",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "created_at": "2026-12-17T18:59:35+00:00",
+      "title": "Joint Discrete Diffusion",
+      "text": "Joint Discrete Diffusion — Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Tw…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 70.4,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 50.0,
+        "recency": 96.8
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "1d7609cc121403e9210d624425461f03534a82dfd100a6d125d772cbc88185d7"
+    },
+    {
+      "id": "vercel-ai-releases:66ad85c8618b0425e403",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13",
+      "created_at": "2026-12-17T18:55:51+00:00",
+      "title": "ai@7.1.13",
+      "text": "ai@7.1.13 — ### Patch Changes - 24f345b: Start realtime sessions with an empty configuration when `experimental_connectRealtime` is called without `sessionConfig`. If you send the startup event manually, pass `sessionConfig: false` to avoid sending it twice.",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 81.8,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 96.7
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "9747d2ef4a1c283fe801f4243fdbdc90d68080cd3292b2f9f7988c8691b71acc"
+    },
+    {
+      "id": "arxiv-ai:caf285f6239c11094dca",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "created_at": "2026-12-17T18:47:30+00:00",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "text": "WAMology: What Matters in World Action Modeling — World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first…",
+      "source_key": "arxiv-ai",
+      "category_id": "model-progress",
+      "source_label": "arXiv cs.AI 最新研究",
+      "source_type": "preprint_feed",
+      "source_tier": "未同儕審查研究",
+      "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
+      "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
+      "ranking_score_0_100": 77.8,
+      "ranking_components_0_100": {
+        "source_quality": 72.0,
+        "keyword_relevance": 75.0,
+        "recency": 96.7
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "f8073f53afff54b90188a4164fa6759765e3ce9f6e9a4789c1808e3917ef4cd5"
+    },
+    {
+      "id": "vercel-ai-releases:ade48ebb69fa834db598",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.12",
+      "created_at": "2026-12-17T18:23:55+00:00",
+      "title": "ai@7.1.12",
+      "text": "ai@7.1.12 — ### Patch Changes - 56dde4b: feat(ai): add `experimental_connectRealtime` for server-owned realtime connections Opens a server-side WebSocket connection to a realtime model, sends the startup event, and returns `send()`, `close()` and an async iterable of normalized server events. - 56dde4b: Report realtime connection failures and aborts through the event iterator, reject new sends during shutdown, include queued sends in the close timeout, and settle overlapping event reads. - Updated dependencies [ec3590a] - Upd…",
+      "source_key": "vercel-ai-releases",
+      "category_id": "engineering-methods",
+      "source_label": "Vercel AI SDK Releases",
+      "source_type": "github_release",
+      "source_tier": "官方開源專案",
+      "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+      "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "ranking_score_0_100": 81.8,
+      "ranking_components_0_100": {
+        "source_quality": 95.0,
+        "keyword_relevance": 50.0,
+        "recency": 96.6
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "890994a9b88a6485aef4bf716cc9fc442591f97eb59ae347802daa4fb7781144"
+    },
+    {
+      "id": "huggingface-blog:ee706ac258555a120e84",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "created_at": "2026-12-17T17:52:43+00:00",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "text": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source_key": "huggingface-blog",
+      "category_id": "model-progress",
+      "source_label": "Hugging Face Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方平台",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 73.8,
+      "ranking_components_0_100": {
+        "source_quality": 94.0,
+        "keyword_relevance": 25.0,
+        "recency": 96.4
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "8588973b51f65507f817fa4560f5a99e7d00d208ccd6ae522b4827638262392c"
+    },
+    {
+      "id": "google-ai-blog:e5453592470cc1dfb238",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "created_at": "2026-12-17T17:00:00+00:00",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights. — The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "source_key": "google-ai-blog",
+      "category_id": "ai-application-monetization",
+      "source_label": "Google AI Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方公司",
+      "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+      "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+      "ranking_score_0_100": 75.7,
+      "ranking_components_0_100": {
+        "source_quality": 98.0,
+        "keyword_relevance": 25.0,
+        "recency": 96.2
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "49f8d6a78b59475b0be3ce3347740a36e1cf75414d80299e5dbedc316e3f0c37"
+    },
+    {
+      "id": "google-ai-blog:5780ebee5f59eacf55d8",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "created_at": "2026-12-17T14:00:00+00:00",
+      "title": "What artists taught us about creative tools in 2026",
+      "text": "What artists taught us about creative tools in 2026 — Scrolling collage of various artistic works",
+      "source_key": "google-ai-blog",
+      "category_id": "ai-application-monetization",
+      "source_label": "Google AI Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方公司",
+      "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+      "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+      "ranking_score_0_100": 75.6,
+      "ranking_components_0_100": {
+        "source_quality": 98.0,
+        "keyword_relevance": 25.0,
+        "recency": 95.3
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "115287f08126fb271b48ced8dc75d3ef08b9d597fc31bb63fbd40e4508ea47da"
+    },
     {
       "id": "vercel-ai-releases:3939390a10a448e436be",
       "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.349",
@@ -73,6 +271,50 @@
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "7e48c0cfccdf46cae24e3fd3108154e5e9e85e3e0a2326631ad9b57f159237c7"
+    },
+    {
+      "id": "nvidia-developer:85036cfe373b9faf2c7e",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "created_at": "2026-12-17T00:01:23+00:00",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "text": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX — Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+      "source_key": "nvidia-developer",
+      "category_id": "engineering-methods",
+      "source_label": "NVIDIA Developer Blog",
+      "source_type": "official_feed",
+      "source_tier": "官方工程",
+      "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+      "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+      "ranking_score_0_100": 81.7,
+      "ranking_components_0_100": {
+        "source_quality": 97.0,
+        "keyword_relevance": 50.0,
+        "recency": 91.1
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "b13e2281052b234b2b9b0618383432a6ee3c6977ff0d04fe6680cc851d6faa9d"
+    },
+    {
+      "id": "openai-news:a9e79e8ade0e86345d99",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "created_at": "2026-12-17T00:00:00+00:00",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "text": "PerfectTed is making AI everyone’s advantage — Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source_key": "openai-news",
+      "category_id": "ai-application-monetization",
+      "source_label": "OpenAI News",
+      "source_type": "official_feed",
+      "source_tier": "官方公司",
+      "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+      "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+      "ranking_score_0_100": 98.2,
+      "ranking_components_0_100": {
+        "source_quality": 100.0,
+        "keyword_relevance": 100.0,
+        "recency": 91.1
+      },
+      "decision_use": "learning_context_not_execution_gate",
+      "integrity_hash": "d1db0e5586d2c7388e6179dcc2f9b528c34e6a2b255193fa6aada8650843f522"
     },
     {
       "id": "arxiv-ai:b0b88a472ea5fb2ad503",
@@ -219,11 +461,11 @@
       "source_tier": "官方工程",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 81.6,
+      "ranking_score_0_100": 80.2,
       "ranking_components_0_100": {
         "source_quality": 97.0,
         "keyword_relevance": 50.0,
-        "recency": 90.6
+        "recency": 83.6
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "4bce5229f7a1dfa89305c5b62234c31f0e4780878fdc4fff127a834a53ed54be"
@@ -417,11 +659,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 81.8,
+      "ranking_score_0_100": 80.4,
       "ranking_components_0_100": {
         "source_quality": 98.0,
         "keyword_relevance": 50.0,
-        "recency": 89.1
+        "recency": 82.2
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "5c05fcd77b8afcd65ae316fa87189728ba1d6acab8d047a30cb5160508c3c274"
@@ -439,11 +681,11 @@
       "source_tier": "官方研究",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 76.4,
+      "ranking_score_0_100": 73.9,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 25.0,
-        "recency": 94.6
+        "recency": 82.1
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "a1c68acc9bb59bbc2797435295d5f4c6a2cac0579095dca44f2c38f89269df68"
@@ -461,11 +703,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 72.2,
+      "ranking_score_0_100": 70.8,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 88.3
+        "recency": 81.4
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "bea29c1a9a25b5eaa00579124c64ba418f9b59cdb754743b5af22299420603a1"
@@ -483,11 +725,11 @@
       "source_tier": "官方研究",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 76.0,
+      "ranking_score_0_100": 73.5,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 25.0,
-        "recency": 92.3
+        "recency": 79.8
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "9ea33e9cb27b51b9152d12f8ec44df1df360b0222da1a03ee3344cab4c1bcec9"
@@ -505,11 +747,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 82.1,
+      "ranking_score_0_100": 80.7,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 50.0,
-        "recency": 85.5
+        "recency": 78.6
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "ca254f49702f2c4e930b50d652f87718b4fae733aca294f9ae87e8ba712c864d"
@@ -527,11 +769,11 @@
       "source_tier": "官方工程",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 80.3,
+      "ranking_score_0_100": 78.9,
       "ranking_components_0_100": {
         "source_quality": 97.0,
         "keyword_relevance": 50.0,
-        "recency": 83.8
+        "recency": 76.9
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "eb99c29f72004de2adac49023eab3105e37d7b0d4cc0f5a11861790642a24451"
@@ -549,11 +791,11 @@
       "source_tier": "官方平台",
       "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
       "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "ranking_score_0_100": 71.3,
+      "ranking_score_0_100": 69.9,
       "ranking_components_0_100": {
         "source_quality": 94.0,
         "keyword_relevance": 25.0,
-        "recency": 83.8
+        "recency": 76.8
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "371e449092bcf4a89515acb3bb73d96e714d75c7421339a5e1c63654a95f9697"
@@ -637,11 +879,11 @@
       "source_tier": "官方公司",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 87.8,
+      "ranking_score_0_100": 86.4,
       "ranking_components_0_100": {
         "source_quality": 100.0,
         "keyword_relevance": 75.0,
-        "recency": 76.6
+        "recency": 69.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "5995b4e1b0bf40aa0a067378b29fa21d7dacda955c688025bf44014be9215902"
@@ -835,11 +1077,11 @@
       "source_tier": "官方開源專案",
       "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
       "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "ranking_score_0_100": 74.5,
+      "ranking_score_0_100": 73.1,
       "ranking_components_0_100": {
         "source_quality": 95.0,
         "keyword_relevance": 50.0,
-        "recency": 59.8
+        "recency": 52.9
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7"
@@ -1495,11 +1737,11 @@
       "source_tier": "官方開源專案",
       "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
       "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "ranking_score_0_100": 69.9,
+      "ranking_score_0_100": 68.5,
       "ranking_components_0_100": {
         "source_quality": 95.0,
         "keyword_relevance": 50.0,
-        "recency": 37.1
+        "recency": 30.1
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae"
@@ -1649,11 +1891,11 @@
       "source_tier": "官方產品",
       "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
       "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-      "ranking_score_0_100": 68.3,
+      "ranking_score_0_100": 66.9,
       "ranking_components_0_100": {
         "source_quality": 96.0,
         "keyword_relevance": 50.0,
-        "recency": 26.6
+        "recency": 19.7
       },
       "decision_use": "learning_context_not_execution_gate",
       "integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
@@ -33184,6 +33426,84 @@
         }
       ],
       "run_hash": "9eade68dbd17b7619870ee83dd8af5f7bf57da17de0e83eea06b647dcf3b465a"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T05:52:47+00:00",
+      "revision": 1,
+      "supersedes_generated_at": null,
+      "previous_run_hash": "9eade68dbd17b7619870ee83dd8af5f7bf57da17de0e83eea06b647dcf3b465a",
+      "lead_brief_id": "brief-ai-application-monetization",
+      "briefs": [
+        {
+          "category_id": "ai-application-monetization",
+          "theme_id": "agent-reliability",
+          "headline": "代理正在成為新介面，但可靠性會比自治程度更早決定價值",
+          "standfirst": "代理能做更多事不代表使用者敢放手；可預覽計畫、限制權限與保留稽核軌跡才是進入正式流程的門票。",
+          "common_interpretation": "產品競爭正聚焦在代理可跨工具、跨資料與長時間自主執行。",
+          "variant_view": "短期勝負更可能由失敗可見性與人工接管成本決定，而不是誰宣稱的自治程度最高。",
+          "second_order_effect": "治理與可觀測性若成為採用門檻，評測市場會從單題能力轉向端到端任務完成率與事故成本。",
+          "practical_readthrough": "測代理時保留完整計畫、工具呼叫、失敗點與人工接手時間；只看成功展示會系統性高估價值。",
+          "falsifier": "若無監督代理在真實長任務的錯誤率、回復成本與權限事故持續下降，自治程度才可能重新成為主要差異。",
+          "evidence_refs": [
+            {
+              "item_id": "openai-news:cf43bdf1328935a67eb6",
+              "item_integrity_hash": "5995b4e1b0bf40aa0a067378b29fa21d7dacda955c688025bf44014be9215902"
+            },
+            {
+              "item_id": "google-ai-blog:472a13cd5b8ace52619d",
+              "item_integrity_hash": "5c05fcd77b8afcd65ae316fa87189728ba1d6acab8d047a30cb5160508c3c274"
+            },
+            {
+              "item_id": "cursor-changelog:e905cdda43e51be50f06",
+              "item_integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
+            }
+          ],
+          "brief_hash": "8668bbf85660ad48f871d71dc5567263efb62e484503a38dcec236749d690b7e"
+        },
+        {
+          "category_id": "engineering-methods",
+          "theme_id": "inference-economics",
+          "headline": "下一輪 AI 工程優勢，可能來自每一美元交付更多可靠推理",
+          "standfirst": "模型能力差距縮小後，吞吐、延遲、記憶體與失敗重試會直接決定產品能否承擔真實流量。",
+          "common_interpretation": "更快的硬體與推論框架通常被直接解讀為更低成本與更高產能。",
+          "variant_view": "峰值吞吐不是單位經濟；只有把併發、尾延遲、品質損失與維運成本一起算，效能才會變成商業優勢。",
+          "second_order_effect": "推論效率提高可能反而釋放更多代理步驟與更長上下文，使總運算需求上升而非下降。",
+          "practical_readthrough": "用自己的提示長度與併發做 A/B，至少同時記錄成功率、P95 延遲、每項任務成本與品質回歸。",
+          "falsifier": "若新方法只在單一基準提高峰值吞吐，卻沒有真實負載、品質與總成本資料，不應宣稱已改善生產經濟性。",
+          "evidence_refs": [
+            {
+              "item_id": "nvidia-developer:85036cfe373b9faf2c7e",
+              "item_integrity_hash": "b13e2281052b234b2b9b0618383432a6ee3c6977ff0d04fe6680cc851d6faa9d"
+            },
+            {
+              "item_id": "transformers-releases:c15bef7450e2c4bc4043",
+              "item_integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7"
+            }
+          ],
+          "brief_hash": "712692416bac89d9050f2f88885fe8b89f4f868949cb0e190b7912e4e40b2824"
+        },
+        {
+          "category_id": "model-progress",
+          "theme_id": "benchmark-to-reliability",
+          "headline": "榜單上的進步，仍要經過真實任務可靠性這一關",
+          "standfirst": "評測分數能指出能力方向，卻不能自動涵蓋資料污染、工具失敗、長任務漂移與你的工作分布。",
+          "common_interpretation": "新基準或更高分數常被視為模型能力已全面提升。",
+          "variant_view": "真正可用的進步是失敗分布改變，而不只是平均分上升；尤其要看最差案例與重試成本。",
+          "second_order_effect": "企業會更依賴自有評測集，公開榜單對採購與模型路由的決定力可能下降。",
+          "practical_readthrough": "從研究中只取一個可驗證假說，放進自己的固定任務集；同時保存失敗案例，不用單一平均分做結論。",
+          "falsifier": "若公開基準提升能在多個獨立真實任務集穩定重現，且尾端失敗同步下降，榜單才可作為較強代理指標。",
+          "evidence_refs": [
+            {
+              "item_id": "arxiv-ai:caf285f6239c11094dca",
+              "item_integrity_hash": "f8073f53afff54b90188a4164fa6759765e3ce9f6e9a4789c1808e3917ef4cd5"
+            }
+          ],
+          "brief_hash": "0afe43121fa5a3d9978d841fc66509f7bfbc1e4f189bc9e24301ca130f02f160"
+        }
+      ],
+      "run_hash": "7088297776f03fb9b11bf62ae8ee95fabd8d7151dca600181c69336deee1219c"
     }
   ]
 }
