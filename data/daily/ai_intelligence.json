@@ -1,15 +1,13 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-18T05:52:47+00:00",
+  "generated_at": "2026-12-19T05:42:07+00:00",
   "window_hours": 336,
   "quality": {
-    "status": "degraded",
+    "status": "pass",
     "provider": "official_feeds_github_releases_arxiv",
     "execution_gate_eligible": false,
     "failures": [],
-    "degradations": [
-      "機構觀點跨來源證據不足：模型進展。"
-    ],
+    "degradations": [],
     "method": "official RSS/Atom + official GitHub releases + arXiv preprints; source diversity cap; deterministic topic-context synthesis with explicit editorial-hypothesis boundary"
   },
   "summary": {
@@ -19,7 +17,7 @@
     "successful_sources": 10,
     "failed_sources": 0,
     "editorial_briefs": 3,
-    "editorial_pass": 2
+    "editorial_pass": 3
   },
   "source_checks": [
     {
@@ -28,10 +26,10 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
-      "raw_items": 1474,
-      "eligible_items": 17
+      "raw_items": 1481,
+      "eligible_items": 21
     },
     {
       "source_key": "google-ai-blog",
@@ -39,7 +37,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 5
@@ -50,7 +48,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://www.cursor.com/changelog/rss.xml",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 50,
       "eligible_items": 1
@@ -61,7 +59,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vercel/ai/releases?per_page=8",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 8
@@ -72,10 +70,10 @@
       "source_type": "official_feed",
       "category_id": "engineering-methods",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 100,
-      "eligible_items": 24
+      "eligible_items": 23
     },
     {
       "source_key": "vllm-releases",
@@ -83,7 +81,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=8",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 1
@@ -94,7 +92,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=8",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 2
@@ -105,7 +103,7 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 100,
       "eligible_items": 2
@@ -116,10 +114,10 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
-      "raw_items": 944,
-      "eligible_items": 6
+      "raw_items": 100,
+      "eligible_items": 7
     },
     {
       "source_key": "arxiv-ai",
@@ -127,14 +125,14 @@
       "source_type": "preprint_feed",
       "category_id": "model-progress",
       "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-12-18T05:52:47+00:00",
+      "checked_at": "2026-12-19T05:42:07+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 20
     }
   ],
   "editorial_digest": {
-    "status": "degraded",
+    "status": "pass",
     "lead_brief_id": "brief-ai-application-monetization",
     "briefs": [
       {
@@ -163,7 +161,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-14T00:00:00+00:00",
             "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-            "ranking_score_0_100": 86.4,
+            "ranking_score_0_100": 85.0,
             "source_excerpt": "Ollive AI keeps agents in check with the Decisions API and Codex — Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
             "matched_terms": [
               "agent",
@@ -180,7 +178,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-15T18:00:00+00:00",
             "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-            "ranking_score_0_100": 80.4,
+            "ranking_score_0_100": 79.0,
             "source_excerpt": "A more helpful creative agent in Google Flow — a video showing the flow launch film",
             "matched_terms": [
               "agent"
@@ -196,7 +194,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-07T00:00:00+00:00",
             "url": "https://cursor.com/changelog/multiplayer-slack",
-            "ranking_score_0_100": 66.9,
+            "ranking_score_0_100": 65.5,
             "source_excerpt": "Multiplayer Agents Everywhere you Work — Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
             "matched_terms": [
               "agent"
@@ -214,34 +212,33 @@
         "category_id": "engineering-methods",
         "category_title": "工程方法",
         "status": "pass",
-        "theme_id": "inference-economics",
+        "theme_id": "release-velocity-debt",
         "kicker": "工程方法",
-        "headline": "下一輪 AI 工程優勢，可能來自每一美元交付更多可靠推理",
-        "standfirst": "模型能力差距縮小後，吞吐、延遲、記憶體與失敗重試會直接決定產品能否承擔真實流量。",
-        "lede": "今日可回查的共同訊號來自 NVIDIA Developer Blog 的「Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX」，以及 Transformers Releases 的「Patch release v5.27.1」。它們只證明相關主題同時出現，不代表來源認同本站假說。",
-        "common_interpretation": "更快的硬體與推論框架通常被直接解讀為更低成本與更高產能。",
-        "variant_view": "峰值吞吐不是單位經濟；只有把併發、尾延遲、品質損失與維運成本一起算，效能才會變成商業優勢。",
-        "second_order_effect": "推論效率提高可能反而釋放更多代理步驟與更長上下文，使總運算需求上升而非下降。",
-        "practical_readthrough": "用自己的提示長度與併發做 A/B，至少同時記錄成功率、P95 延遲、每項任務成本與品質回歸。",
-        "falsifier": "若新方法只在單一基準提高峰值吞吐，卻沒有真實負載、品質與總成本資料，不應宣稱已改善生產經濟性。",
-        "evidence_source_count": 2,
+        "headline": "AI 框架更新越快，版本選擇本身越像一項風險管理工作",
+        "standfirst": "發布頻率帶來能力，也帶來相容性、行為漂移與維運負債；最新版本不必然是正式環境的最佳版本。",
+        "lede": "今日可回查的共同訊號來自 Vercel AI SDK Releases 的「@ai-sdk/workflow@2.0.137」，以及 Transformers Releases 的「Patch release v5.27.1」。它們只證明相關主題同時出現，不代表來源認同本站假說。",
+        "common_interpretation": "密集發布通常被視為生態活力與產品成熟速度。",
+        "variant_view": "對正式工作流而言，可重現與可回滾可能比追上最新功能更有價值。",
+        "second_order_effect": "穩定介面、版本釘選與遷移工具會成為框架競爭的重要部分，而不只是附屬文件。",
+        "practical_readthrough": "把升級分成破壞性變更、效能、品質與安全四張檢查表；隔離 canary 通過後才更新鎖檔。",
+        "falsifier": "若新版在固定回歸集全面改善且沒有遷移、回滾與行為漂移成本，追新造成的維運負債才被證偽。",
+        "evidence_source_count": 3,
         "matched_term_count": 3,
         "evidence": [
           {
-            "item_id": "nvidia-developer:85036cfe373b9faf2c7e",
-            "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-            "source_key": "nvidia-developer",
-            "source_label": "NVIDIA Developer Blog",
-            "source_type": "official_feed",
-            "created_at": "2026-12-17T00:01:23+00:00",
-            "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-            "ranking_score_0_100": 81.7,
-            "source_excerpt": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX — Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+            "item_id": "vercel-ai-releases:f5099f1928accff03c23",
+            "title": "@ai-sdk/workflow@2.0.137",
+            "source_key": "vercel-ai-releases",
+            "source_label": "Vercel AI SDK Releases",
+            "source_type": "github_release",
+            "created_at": "2026-12-18T17:39:44+00:00",
+            "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.137",
+            "ranking_score_0_100": 89.3,
+            "source_excerpt": "@ai-sdk/workflow@2.0.137 — ### Patch Changes - ba81b84: Limit `WorkflowAgent` approval replay to 1,000 responses per continuation and run up to 16 approved local calls concurrently by default. Cancelling replay skips queued calls and invokes `onAbort`. New model-generated calls keep their existing concurrency default. Tools and callbacks now share a shallow…",
             "matched_terms": [
-              "latency",
-              "gpu"
+              "sdk"
             ],
-            "item_integrity_hash": "b13e2281052b234b2b9b0618383432a6ee3c6977ff0d04fe6680cc851d6faa9d",
+            "item_integrity_hash": "ec632f7069916aac0996d584af42ef9825386f76684c9809875d24c6dd49c495",
             "relationship": "topic_context_not_endorsement"
           },
           {
@@ -252,36 +249,52 @@
             "source_type": "github_release",
             "created_at": "2026-12-11T15:38:15+00:00",
             "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-            "ranking_score_0_100": 73.1,
+            "ranking_score_0_100": 71.7,
             "source_excerpt": "Patch release v5.27.1 — # Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the at…",
             "matched_terms": [
-              "quantization"
+              "release"
             ],
             "item_integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7",
+            "relationship": "topic_context_not_endorsement"
+          },
+          {
+            "item_id": "vllm-releases:63cc90e121952431e31d",
+            "title": "v0.35.0",
+            "source_key": "vllm-releases",
+            "source_label": "vLLM Releases",
+            "source_type": "github_release",
+            "created_at": "2026-12-08T11:07:57+00:00",
+            "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+            "ranking_score_0_100": 67.1,
+            "source_excerpt": "v0.35.0 — # v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support,…",
+            "matched_terms": [
+              "release"
+            ],
+            "item_integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae",
             "relationship": "topic_context_not_endorsement"
           }
         ],
         "editorial_scope": "editorial_hypothesis_not_source_claim",
         "novelty_status": "changed",
-        "what_changed": "主軸由「AI 框架更新越快，版本選擇本身越像一項風險管理工作」轉為「下一輪 AI 工程優勢，可能來自每一美元交付更多可靠推理」。"
+        "what_changed": "主軸由「下一輪 AI 工程優勢，可能來自每一美元交付更多可靠推理」轉為「AI 框架更新越快，版本選擇本身越像一項風險管理工作」。"
       },
       {
         "id": "brief-model-progress",
         "category_id": "model-progress",
         "category_title": "模型進展",
-        "status": "degraded",
+        "status": "pass",
         "theme_id": "benchmark-to-reliability",
         "kicker": "模型進展",
         "headline": "榜單上的進步，仍要經過真實任務可靠性這一關",
         "standfirst": "評測分數能指出能力方向，卻不能自動涵蓋資料污染、工具失敗、長任務漂移與你的工作分布。",
-        "lede": "今日只有 arXiv cs.AI 最新研究 的「WAMology: What Matters in World Action Modeling」命中此主題；不宣稱形成跨來源訊號。",
+        "lede": "今日可回查的共同訊號來自 arXiv cs.AI 最新研究 的「WAMology: What Matters in World Action Modeling」，以及 Hugging Face Blog 的「The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level」。它們只證明相關主題同時出現，不代表來源認同本站假說。",
         "common_interpretation": "新基準或更高分數常被視為模型能力已全面提升。",
         "variant_view": "真正可用的進步是失敗分布改變，而不只是平均分上升；尤其要看最差案例與重試成本。",
         "second_order_effect": "企業會更依賴自有評測集，公開榜單對採購與模型路由的決定力可能下降。",
         "practical_readthrough": "從研究中只取一個可驗證假說，放進自己的固定任務集；同時保存失敗案例，不用單一平均分做結論。",
         "falsifier": "若公開基準提升能在多個獨立真實任務集穩定重現，且尾端失敗同步下降，榜單才可作為較強代理指標。",
-        "evidence_source_count": 1,
-        "matched_term_count": 1,
+        "evidence_source_count": 2,
+        "matched_term_count": 2,
         "evidence": [
           {
             "item_id": "arxiv-ai:caf285f6239c11094dca",
@@ -291,18 +304,34 @@
             "source_type": "preprint_feed",
             "created_at": "2026-12-17T18:47:30+00:00",
             "url": "https://arxiv.org/abs/2612.29375v1",
-            "ranking_score_0_100": 77.8,
+            "ranking_score_0_100": 76.4,
             "source_excerpt": "WAMology: What Matters in World Action Modeling — World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from p…",
             "matched_terms": [
               "benchmark"
             ],
             "item_integrity_hash": "f8073f53afff54b90188a4164fa6759765e3ce9f6e9a4789c1808e3917ef4cd5",
             "relationship": "topic_context_not_endorsement"
+          },
+          {
+            "item_id": "huggingface-blog:69748ed582278ac19b50",
+            "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+            "source_key": "huggingface-blog",
+            "source_label": "Hugging Face Blog",
+            "source_type": "official_feed",
+            "created_at": "2026-12-18T00:00:00+00:00",
+            "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+            "ranking_score_0_100": 72.7,
+            "source_excerpt": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+            "matched_terms": [
+              "reasoning"
+            ],
+            "item_integrity_hash": "7f4320d60f2183710dfda009b2bb05caa35b55cacc7523b630ffa6d39f024d83",
+            "relationship": "topic_context_not_endorsement"
           }
         ],
         "editorial_scope": "editorial_hypothesis_not_source_claim",
-        "novelty_status": "refreshed",
-        "what_changed": "主軸未變；替換 1 則、加入 1 則主題訊號，新增來源為 arXiv cs.AI 最新研究。"
+        "novelty_status": "reinforced",
+        "what_changed": "主軸未變；新增 1 則主題訊號，來自 Hugging Face Blog。"
       }
     ],
     "policy_hash": "5db2848411307593482a8173e92b8ab1fb3b537a6dccb00938ccb0982ce5f63c",
@@ -317,11 +346,11 @@
       "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
-      "item_id": "nvidia-developer:352ed589f222e4a77dd8",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-      "source_label": "NVIDIA Developer Blog",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      "item_id": "vercel-ai-releases:f5099f1928accff03c23",
+      "title": "@ai-sdk/workflow@2.0.137",
+      "action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+      "source_label": "Vercel AI SDK Releases",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.137"
     },
     {
       "item_id": "arxiv-ai:caf285f6239c11094dca",
@@ -356,14 +385,36 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 98.2,
+          "ranking_score_0_100": 96.8,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 100.0,
-            "recency": 91.1
+            "recency": 84.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "d1db0e5586d2c7388e6179dcc2f9b528c34e6a2b255193fa6aada8650843f522"
+        },
+        {
+          "id": "openai-news:5bd559d3620895a8d14f",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "created_at": "2026-12-18T00:00:00+00:00",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work — Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "source_key": "openai-news",
+          "category_id": "ai-application-monetization",
+          "source_label": "OpenAI News",
+          "source_type": "official_feed",
+          "source_tier": "官方公司",
+          "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
+          "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
+          "ranking_score_0_100": 90.7,
+          "ranking_components_0_100": {
+            "source_quality": 100.0,
+            "keyword_relevance": 75.0,
+            "recency": 91.2
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "0976a645bbf2083f08c49ebf41693c2d882debb05f856c75f636af1fa62ed3b2"
         },
         {
           "id": "openai-news:cf43bdf1328935a67eb6",
@@ -378,36 +429,14 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 86.4,
+          "ranking_score_0_100": 85.0,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 75.0,
-            "recency": 69.7
+            "recency": 62.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "5995b4e1b0bf40aa0a067378b29fa21d7dacda955c688025bf44014be9215902"
-        },
-        {
-          "id": "openai-news:297804c941d40c1c012f",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "created_at": "2026-12-15T06:00:00+00:00",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "text": "AI use is accelerating. So is the gap between companies. — Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-          "source_key": "openai-news",
-          "category_id": "ai-application-monetization",
-          "source_label": "OpenAI News",
-          "source_type": "official_feed",
-          "source_tier": "官方公司",
-          "why_it_matters": "這是採用或付費線索；仍要區分產品宣布、客戶案例與已認列收入。",
-          "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 80.7,
-          "ranking_components_0_100": {
-            "source_quality": 100.0,
-            "keyword_relevance": 50.0,
-            "recency": 78.6
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "ca254f49702f2c4e930b50d652f87718b4fae733aca294f9ae87e8ba712c864d"
         },
         {
           "id": "google-ai-blog:472a13cd5b8ace52619d",
@@ -422,11 +451,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 80.4,
+          "ranking_score_0_100": 79.0,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 50.0,
-            "recency": 82.2
+            "recency": 75.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "5c05fcd77b8afcd65ae316fa87189728ba1d6acab8d047a30cb5160508c3c274"
@@ -444,11 +473,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 75.7,
+          "ranking_score_0_100": 74.3,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 96.2
+            "recency": 89.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "49f8d6a78b59475b0be3ce3347740a36e1cf75414d80299e5dbedc316e3f0c37"
@@ -466,11 +495,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 75.6,
+          "ranking_score_0_100": 74.1,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 95.3
+            "recency": 88.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "115287f08126fb271b48ced8dc75d3ef08b9d597fc31bb63fbd40e4508ea47da"
@@ -488,11 +517,11 @@
           "source_tier": "官方產品",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 66.9,
+          "ranking_score_0_100": 65.5,
           "ranking_components_0_100": {
             "source_quality": 96.0,
             "keyword_relevance": 50.0,
-            "recency": 19.7
+            "recency": 12.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "8a0e534c98f1164492d3a3bb778fd5b12c3da0f5d8e2c8b605e1b3bb8c8e8ff8"
@@ -512,11 +541,11 @@
       ],
       "items": [
         {
-          "id": "vercel-ai-releases:f5256055691563a9b26a",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14",
-          "created_at": "2026-12-17T22:59:03+00:00",
-          "title": "ai@7.1.14",
-          "text": "ai@7.1.14 — ### Patch Changes - 808ed47: refactor(ai): deduplicate provider and tool metadata handling in `toUIMessageChunk` - d4d07c1: perf(ai): decouple runtime schema validation from JSON Schema converters and drop `zodSchema()` wrapper on internal UI Mini validators, reducing `DefaultChatTransport` / `WebSocketChatTransport` browser bundles by ~38 KiB - 85e5691: fix(ai): avoid re-entrant `pipeTo` abort during early `fullStream` cancellation on Node.js 26.15.1+ - 94e47c0: fix(ai): prevent a circular import when loading `De…",
+          "id": "vercel-ai-releases:f5099f1928accff03c23",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.137",
+          "created_at": "2026-12-18T17:39:44+00:00",
+          "title": "@ai-sdk/workflow@2.0.137",
+          "text": "@ai-sdk/workflow@2.0.137 — ### Patch Changes - ba81b84: Limit `WorkflowAgent` approval replay to 1,000 responses per continuation and run up to 16 approved local calls concurrently by default. Cancelling replay skips queued calls and invokes `onAbort`. New model-generated calls keep their existing concurrency default. Tools and callbacks now share a shallow-frozen conversation array per step. Mutating the shared array in place throws a `TypeError`. Copy it with `[...messages]` before modifying it. - Updated dependencies [824f1f5] - Updated…",
           "source_key": "vercel-ai-releases",
           "category_id": "engineering-methods",
           "source_label": "Vercel AI SDK Releases",
@@ -524,43 +553,43 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 82.1,
+          "ranking_score_0_100": 89.3,
           "ranking_components_0_100": {
             "source_quality": 95.0,
-            "keyword_relevance": 50.0,
-            "recency": 97.9
+            "keyword_relevance": 75.0,
+            "recency": 96.4
           },
           "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "95819fbf31965d3dfc70d2fe27629a45b1c36afa19869348570003513e2806fb"
+          "integrity_hash": "ec632f7069916aac0996d584af42ef9825386f76684c9809875d24c6dd49c495"
         },
         {
-          "id": "vercel-ai-releases:66ad85c8618b0425e403",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13",
-          "created_at": "2026-12-17T18:55:51+00:00",
-          "title": "ai@7.1.13",
-          "text": "ai@7.1.13 — ### Patch Changes - 24f345b: Start realtime sessions with an empty configuration when `experimental_connectRealtime` is called without `sessionConfig`. If you send the startup event manually, pass `sessionConfig: false` to avoid sending it twice.",
-          "source_key": "vercel-ai-releases",
+          "id": "nvidia-developer:16a02f697ee2dd2dad14",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "created_at": "2026-12-18T17:40:22+00:00",
+          "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+          "text": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture — To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+          "source_key": "nvidia-developer",
           "category_id": "engineering-methods",
-          "source_label": "Vercel AI SDK Releases",
-          "source_type": "github_release",
-          "source_tier": "官方開源專案",
-          "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
-          "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 81.8,
+          "source_label": "NVIDIA Developer Blog",
+          "source_type": "official_feed",
+          "source_tier": "官方工程",
+          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+          "ranking_score_0_100": 82.8,
           "ranking_components_0_100": {
-            "source_quality": 95.0,
+            "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 96.7
+            "recency": 96.4
           },
           "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "9747d2ef4a1c283fe801f4243fdbdc90d68080cd3292b2f9f7988c8691b71acc"
+          "integrity_hash": "2ad66a9b3e66e7d0c6979c2832c53617055726c781b7d46c8d609ee441b85ae4"
         },
         {
-          "id": "vercel-ai-releases:ade48ebb69fa834db598",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.12",
-          "created_at": "2026-12-17T18:23:55+00:00",
-          "title": "ai@7.1.12",
-          "text": "ai@7.1.12 — ### Patch Changes - 56dde4b: feat(ai): add `experimental_connectRealtime` for server-owned realtime connections Opens a server-side WebSocket connection to a realtime model, sends the startup event, and returns `send()`, `close()` and an async iterable of normalized server events. - 56dde4b: Report realtime connection failures and aborts through the event iterator, reject new sends during shutdown, include queued sends in the close timeout, and settle overlapping event reads. - Updated dependencies [ec3590a] - Upd…",
+          "id": "vercel-ai-releases:f15afb42fb401532dceb",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.351",
+          "created_at": "2026-12-18T20:58:22+00:00",
+          "title": "@ai-sdk/vue@3.0.351",
+          "text": "@ai-sdk/vue@3.0.351 — ### Patch Changes - ai@6.0.351",
           "source_key": "vercel-ai-releases",
           "category_id": "engineering-methods",
           "source_label": "Vercel AI SDK Releases",
@@ -568,14 +597,58 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 81.8,
+          "ranking_score_0_100": 82.0,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 96.6
+            "recency": 97.4
           },
           "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "890994a9b88a6485aef4bf716cc9fc442591f97eb59ae347802daa4fb7781144"
+          "integrity_hash": "a54ede9b63f6ae3decf77e070bd47206d494d01bbfbbe6dc768bf03f79cea985"
+        },
+        {
+          "id": "vercel-ai-releases:f410ec00e608e6142997",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.351",
+          "created_at": "2026-12-18T20:57:47+00:00",
+          "title": "ai@6.0.351",
+          "text": "ai@6.0.351 — ### Patch Changes - Updated dependencies [3782c36] - Updated dependencies [b2e6b41] - @ai-sdk/gateway@3.0.256",
+          "source_key": "vercel-ai-releases",
+          "category_id": "engineering-methods",
+          "source_label": "Vercel AI SDK Releases",
+          "source_type": "github_release",
+          "source_tier": "官方開源專案",
+          "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+          "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+          "ranking_score_0_100": 82.0,
+          "ranking_components_0_100": {
+            "source_quality": 95.0,
+            "keyword_relevance": 50.0,
+            "recency": 97.4
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "aac31b3e5011d233914207da664e15be3c6983d5f0ccf2919f8b72bbedb9a991"
+        },
+        {
+          "id": "nvidia-developer:d19121d78f4ce34539e6",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+          "created_at": "2026-12-17T18:54:41+00:00",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "text": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo — An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+          "source_key": "nvidia-developer",
+          "category_id": "engineering-methods",
+          "source_label": "NVIDIA Developer Blog",
+          "source_type": "official_feed",
+          "source_tier": "官方工程",
+          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+          "ranking_score_0_100": 81.4,
+          "ranking_components_0_100": {
+            "source_quality": 97.0,
+            "keyword_relevance": 50.0,
+            "recency": 89.6
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "caa4ede380c00eb1451d739c31971995c92d766b75a567920c8f675bfbb2ee72"
         },
         {
           "id": "nvidia-developer:85036cfe373b9faf2c7e",
@@ -590,58 +663,14 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 81.7,
+          "ranking_score_0_100": 80.3,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 91.1
+            "recency": 84.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "b13e2281052b234b2b9b0618383432a6ee3c6977ff0d04fe6680cc851d6faa9d"
-        },
-        {
-          "id": "nvidia-developer:352ed589f222e4a77dd8",
-          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-          "created_at": "2026-12-15T22:56:08+00:00",
-          "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-          "text": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents — Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-          "source_key": "nvidia-developer",
-          "category_id": "engineering-methods",
-          "source_label": "NVIDIA Developer Blog",
-          "source_type": "official_feed",
-          "source_tier": "官方工程",
-          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
-          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 80.2,
-          "ranking_components_0_100": {
-            "source_quality": 97.0,
-            "keyword_relevance": 50.0,
-            "recency": 83.6
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "4bce5229f7a1dfa89305c5b62234c31f0e4780878fdc4fff127a834a53ed54be"
-        },
-        {
-          "id": "nvidia-developer:16a02f697ee2dd2dad14",
-          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
-          "created_at": "2026-12-15T00:07:43+00:00",
-          "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-          "text": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture — To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
-          "source_key": "nvidia-developer",
-          "category_id": "engineering-methods",
-          "source_label": "NVIDIA Developer Blog",
-          "source_type": "official_feed",
-          "source_tier": "官方工程",
-          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
-          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 78.9,
-          "ranking_components_0_100": {
-            "source_quality": 97.0,
-            "keyword_relevance": 50.0,
-            "recency": 76.9
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "eb99c29f72004de2adac49023eab3105e37d7b0d4cc0f5a11861790642a24451"
         },
         {
           "id": "transformers-releases:c15bef7450e2c4bc4043",
@@ -656,11 +685,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 73.1,
+          "ranking_score_0_100": 71.7,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 52.9
+            "recency": 45.8
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7"
@@ -678,11 +707,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 68.5,
+          "ranking_score_0_100": 67.1,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 30.1
+            "recency": 23.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "42eeddfd2353caf208a963828f798dd2561d3aec5b94941003ed1b78ae0af8ae"
@@ -713,14 +742,36 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 77.8,
+          "ranking_score_0_100": 76.4,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 75.0,
-            "recency": 96.7
+            "recency": 89.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "f8073f53afff54b90188a4164fa6759765e3ce9f6e9a4789c1808e3917ef4cd5"
+        },
+        {
+          "id": "huggingface-blog:69748ed582278ac19b50",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "created_at": "2026-12-18T00:00:00+00:00",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "text": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source_key": "huggingface-blog",
+          "category_id": "model-progress",
+          "source_label": "Hugging Face Blog",
+          "source_type": "official_feed",
+          "source_tier": "官方平台",
+          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+          "next_action": "讀方法與限制段，確認基準、樣本與失敗案例，再決定是否納入你的評測集。",
+          "ranking_score_0_100": 72.7,
+          "ranking_components_0_100": {
+            "source_quality": 94.0,
+            "keyword_relevance": 25.0,
+            "recency": 91.2
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "7f4320d60f2183710dfda009b2bb05caa35b55cacc7523b630ffa6d39f024d83"
         },
         {
           "id": "deepmind-blog:eae2e5f8a61966bbe6cb",
@@ -735,11 +786,11 @@
           "source_tier": "官方研究",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 73.9,
+          "ranking_score_0_100": 72.5,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 25.0,
-            "recency": 82.1
+            "recency": 75.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "a1c68acc9bb59bbc2797435295d5f4c6a2cac0579095dca44f2c38f89269df68"
@@ -757,11 +808,11 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 73.8,
+          "ranking_score_0_100": 72.4,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 96.4
+            "recency": 89.3
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "8588973b51f65507f817fa4560f5a99e7d00d208ccd6ae522b4827638262392c"
@@ -779,11 +830,11 @@
           "source_tier": "官方研究",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 73.5,
+          "ranking_score_0_100": 72.0,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 25.0,
-            "recency": 79.8
+            "recency": 72.7
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "9ea33e9cb27b51b9152d12f8ec44df1df360b0222da1a03ee3344cab4c1bcec9"
@@ -801,11 +852,11 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 70.8,
+          "ranking_score_0_100": 69.4,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 81.4
+            "recency": 74.3
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "bea29c1a9a25b5eaa00579124c64ba418f9b59cdb754743b5af22299420603a1"
@@ -823,11 +874,11 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 70.4,
+          "ranking_score_0_100": 68.9,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 50.0,
-            "recency": 96.8
+            "recency": 89.7
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "bc8e7617e9b75b33a7a3e0caa03b2b722de4e63c1173e2192680a344b1020314"
@@ -845,36 +896,14 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 70.4,
+          "ranking_score_0_100": 68.9,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 50.0,
-            "recency": 96.8
+            "recency": 89.7
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "1d7609cc121403e9210d624425461f03534a82dfd100a6d125d772cbc88185d7"
-        },
-        {
-          "id": "huggingface-blog:b8d15c129b8995d54fb4",
-          "url": "https://huggingface.co/blog/phonon-small",
-          "created_at": "2026-12-15T00:00:00+00:00",
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "text": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "source_key": "huggingface-blog",
-          "category_id": "model-progress",
-          "source_label": "Hugging Face Blog",
-          "source_type": "official_feed",
-          "source_tier": "官方平台",
-          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
-          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 69.9,
-          "ranking_components_0_100": {
-            "source_quality": 94.0,
-            "keyword_relevance": 25.0,
-            "recency": 76.8
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "371e449092bcf4a89515acb3bb73d96e714d75c7421339a5e1c63654a95f9697"
         }
       ]
     }
