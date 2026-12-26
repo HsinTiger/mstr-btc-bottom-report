@@ -1,23 +1,21 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-25T06:55:43+00:00",
+  "generated_at": "2026-12-26T06:36:49+00:00",
   "window_hours": 336,
   "quality": {
-    "status": "degraded",
+    "status": "pass",
     "provider": "official_feeds_github_releases_arxiv",
     "execution_gate_eligible": false,
     "failures": [],
-    "degradations": [
-      "Google DeepMind Blog：not well-formed (invalid token): line 1, column 0"
-    ],
+    "degradations": [],
     "method": "official RSS/Atom + official GitHub releases + arXiv preprints; source diversity cap; deterministic topic-context synthesis with explicit editorial-hypothesis boundary"
   },
   "summary": {
     "categories": 3,
-    "posts": 19,
-    "unique_sources": 7,
-    "successful_sources": 9,
-    "failed_sources": 1,
+    "posts": 21,
+    "unique_sources": 8,
+    "successful_sources": 10,
+    "failed_sources": 0,
     "editorial_briefs": 3,
     "editorial_pass": 3
   },
@@ -28,7 +26,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 1492,
       "eligible_items": 17
@@ -39,7 +37,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 3
@@ -50,7 +48,7 @@
       "source_type": "official_feed",
       "category_id": "ai-application-monetization",
       "url": "https://www.cursor.com/changelog/rss.xml",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 50,
       "eligible_items": 0
@@ -61,7 +59,7 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vercel/ai/releases?per_page=8",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 8,
       "eligible_items": 8
@@ -72,10 +70,10 @@
       "source_type": "official_feed",
       "category_id": "engineering-methods",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 100,
-      "eligible_items": 14
+      "eligible_items": 12
     },
     {
       "source_key": "vllm-releases",
@@ -83,10 +81,10 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=8",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 8,
-      "eligible_items": 0
+      "eligible_items": 1
     },
     {
       "source_key": "transformers-releases",
@@ -94,10 +92,10 @@
       "source_type": "github_release",
       "category_id": "engineering-methods",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=8",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 8,
-      "eligible_items": 1
+      "eligible_items": 0
     },
     {
       "source_key": "deepmind-blog",
@@ -105,11 +103,10 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-25T06:55:43+00:00",
-      "status": "fail",
-      "raw_items": 0,
-      "eligible_items": 0,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "checked_at": "2026-12-26T06:36:49+00:00",
+      "status": "pass",
+      "raw_items": 100,
+      "eligible_items": 2
     },
     {
       "source_key": "huggingface-blog",
@@ -117,7 +114,7 @@
       "source_type": "official_feed",
       "category_id": "model-progress",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 100,
       "eligible_items": 4
@@ -128,7 +125,7 @@
       "source_type": "preprint_feed",
       "category_id": "model-progress",
       "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-12-25T06:55:43+00:00",
+      "checked_at": "2026-12-26T06:36:49+00:00",
       "status": "pass",
       "raw_items": 20,
       "eligible_items": 20
@@ -164,7 +161,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-22T19:00:00+00:00",
             "url": "https://openai.com/index/chatgpt-financial-services-updates",
-            "ranking_score_0_100": 81.4,
+            "ranking_score_0_100": 80.0,
             "source_excerpt": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
             "matched_terms": [
               "search",
@@ -181,7 +178,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-17T17:00:00+00:00",
             "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-            "ranking_score_0_100": 65.7,
+            "ranking_score_0_100": 64.3,
             "source_excerpt": "Try the new Google Finance app on iOS for real-time market data and instant insights. — The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
             "matched_terms": [
               "app"
@@ -220,7 +217,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-21T21:03:59+00:00",
             "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-            "ranking_score_0_100": 78.6,
+            "ranking_score_0_100": 77.2,
             "source_excerpt": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents — Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
             "matched_terms": [
               "agent",
@@ -237,7 +234,7 @@
             "source_type": "github_release",
             "created_at": "2026-12-23T22:10:16+00:00",
             "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.226",
-            "ranking_score_0_100": 80.6,
+            "ranking_score_0_100": 79.1,
             "source_excerpt": "@ai-sdk/workflow-harness@1.0.226 — ### Patch Changes - Updated dependencies [60bb696] - @ai-sdk/harness@2.0.14",
             "matched_terms": [
               "workflow"
@@ -276,7 +273,7 @@
             "source_type": "preprint_feed",
             "created_at": "2026-12-24T17:55:10+00:00",
             "url": "https://arxiv.org/abs/2612.41332v1",
-            "ranking_score_0_100": 85.2,
+            "ranking_score_0_100": 83.8,
             "source_excerpt": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows — Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study th…",
             "matched_terms": [
               "benchmark",
@@ -294,7 +291,7 @@
             "source_type": "official_feed",
             "created_at": "2026-12-18T00:00:00+00:00",
             "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-            "ranking_score_0_100": 64.1,
+            "ranking_score_0_100": 62.7,
             "source_excerpt": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
             "matched_terms": [
               "reasoning"
@@ -304,8 +301,8 @@
           }
         ],
         "editorial_scope": "editorial_hypothesis_not_source_claim",
-        "novelty_status": "refreshed",
-        "what_changed": "主軸未變；替換 1 則、加入 1 則主題訊號，新增來源為 arXiv cs.AI 最新研究。"
+        "novelty_status": "unchanged",
+        "what_changed": "主軸與核心證據未變；今日不製造新故事，保留上一個不同日期的判斷。"
       }
     ],
     "policy_hash": "5db2848411307593482a8173e92b8ab1fb3b537a6dccb00938ccb0982ce5f63c",
@@ -320,11 +317,11 @@
       "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
-      "item_id": "vercel-ai-releases:9c22519ee31586523628",
-      "title": "@ai-sdk/workflow-harness@1.0.226",
+      "item_id": "vllm-releases:c65fdced01abb5267a56",
+      "title": "v0.36.0",
       "action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-      "source_label": "Vercel AI SDK Releases",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.226"
+      "source_label": "vLLM Releases",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
     },
     {
       "item_id": "arxiv-ai:05280de57c57ac31a240",
@@ -359,11 +356,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 88.2,
+          "ranking_score_0_100": 86.7,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 100.0,
-            "recency": 40.8
+            "recency": 33.7
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "d1db0e5586d2c7388e6179dcc2f9b528c34e6a2b255193fa6aada8650843f522"
@@ -381,11 +378,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 82.1,
+          "ranking_score_0_100": 80.7,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 75.0,
-            "recency": 47.9
+            "recency": 40.9
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "0976a645bbf2083f08c49ebf41693c2d882debb05f856c75f636af1fa62ed3b2"
@@ -403,11 +400,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 81.4,
+          "ranking_score_0_100": 80.0,
           "ranking_components_0_100": {
             "source_quality": 100.0,
             "keyword_relevance": 50.0,
-            "recency": 82.2
+            "recency": 75.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "870311f3960416d5275684ab5b0ba94ad1369cd14be427c0e1359ea0a581002f"
@@ -425,11 +422,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 70.4,
+          "ranking_score_0_100": 69.0,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 50.0,
-            "recency": 31.9
+            "recency": 24.8
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "5c05fcd77b8afcd65ae316fa87189728ba1d6acab8d047a30cb5160508c3c274"
@@ -447,11 +444,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 65.7,
+          "ranking_score_0_100": 64.3,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 45.9
+            "recency": 38.8
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "49f8d6a78b59475b0be3ce3347740a36e1cf75414d80299e5dbedc316e3f0c37"
@@ -469,11 +466,11 @@
           "source_tier": "官方公司",
           "why_it_matters": "這可能改變日常 AI 工作流；先用真實任務比較品質、時間與成本，再決定是否採用。",
           "next_action": "挑一個既有任務做 30 分鐘 A/B 測試，記錄品質、耗時與成本；三項至少改善一項才保留。",
-          "ranking_score_0_100": 65.5,
+          "ranking_score_0_100": 64.1,
           "ranking_components_0_100": {
             "source_quality": 98.0,
             "keyword_relevance": 25.0,
-            "recency": 45.0
+            "recency": 37.9
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "115287f08126fb271b48ced8dc75d3ef08b9d597fc31bb63fbd40e4508ea47da"
@@ -493,6 +490,28 @@
       ],
       "items": [
         {
+          "id": "vllm-releases:c65fdced01abb5267a56",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "created_at": "2026-12-25T10:21:27+00:00",
+          "title": "v0.36.0",
+          "text": "v0.36.0 — # v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117, #71232, #72370, #72928, #72980, #73069); Molmo3 multimodal (#73788); Cohere Transcribe 2.0 and Sirocco-ASR-v1 (#73094,…",
+          "source_key": "vllm-releases",
+          "category_id": "engineering-methods",
+          "source_label": "vLLM Releases",
+          "source_type": "github_release",
+          "source_tier": "官方開源專案",
+          "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
+          "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
+          "ranking_score_0_100": 81.3,
+          "ranking_components_0_100": {
+            "source_quality": 95.0,
+            "keyword_relevance": 50.0,
+            "recency": 94.0
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "535f23489fe4304c9a4bd967580c1fbaad5d2ef758e3aedc5660c856d0ab2b60"
+        },
+        {
           "id": "vercel-ai-releases:9c4ce4e26822620da267",
           "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.353",
           "created_at": "2026-12-23T22:16:52+00:00",
@@ -505,11 +524,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.6,
+          "ranking_score_0_100": 79.1,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 90.3
+            "recency": 83.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "54510367b9679cb7a3a3bcdc2700c27137d2057f67ad9a3405d3742711bc2b11"
@@ -527,11 +546,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.6,
+          "ranking_score_0_100": 79.1,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 90.3
+            "recency": 83.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "59edfe2a39f802eb70e0d6f3659e4351443eb920db44b1703b5dbdc34775ecd7"
@@ -549,11 +568,11 @@
           "source_tier": "官方開源專案",
           "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
           "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 80.6,
+          "ranking_score_0_100": 79.1,
           "ranking_components_0_100": {
             "source_quality": 95.0,
             "keyword_relevance": 50.0,
-            "recency": 90.3
+            "recency": 83.2
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "d3279c51af4393d9656ae85e6c1d4702564ce9254730409032ec2b26c1e06829"
@@ -571,11 +590,11 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 78.6,
+          "ranking_score_0_100": 77.2,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 75.6
+            "recency": 68.6
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "047b5958f74850e4b0fa11ddffbffe78d211069f671b6f86aad124d24c9fa6b9"
@@ -593,11 +612,11 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 74.1,
+          "ranking_score_0_100": 72.7,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 53.2
+            "recency": 46.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "2ad66a9b3e66e7d0c6979c2832c53617055726c781b7d46c8d609ee441b85ae4"
@@ -615,36 +634,14 @@
           "source_tier": "官方工程",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 72.8,
+          "ranking_score_0_100": 71.4,
           "ranking_components_0_100": {
             "source_quality": 97.0,
             "keyword_relevance": 50.0,
-            "recency": 46.4
+            "recency": 39.4
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "caa4ede380c00eb1451d739c31971995c92d766b75a567920c8f675bfbb2ee72"
-        },
-        {
-          "id": "transformers-releases:c15bef7450e2c4bc4043",
-          "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-          "created_at": "2026-12-11T15:38:15+00:00",
-          "title": "Patch release v5.27.1",
-          "text": "Patch release v5.27.1 — # Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumul…",
-          "source_key": "transformers-releases",
-          "category_id": "engineering-methods",
-          "source_label": "Transformers Releases",
-          "source_type": "github_release",
-          "source_tier": "官方開源專案",
-          "why_it_matters": "這是可實際測試的正式版本變更；價值在功能、相容性、速度與成本，不在發布聲量。",
-          "next_action": "先讀 breaking changes，在隔離分支跑最小回歸；不要直接升級正式工作流。",
-          "ranking_score_0_100": 63.0,
-          "ranking_components_0_100": {
-            "source_quality": 95.0,
-            "keyword_relevance": 50.0,
-            "recency": 2.6
-          },
-          "decision_use": "learning_context_not_execution_gate",
-          "integrity_hash": "556f44d8e23e8ff68eded4a27893e915a4a3b4074b886e08c86d4b39d75801b7"
         }
       ]
     },
@@ -672,11 +669,11 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 85.3,
+          "ranking_score_0_100": 83.9,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 100.0,
-            "recency": 96.4
+            "recency": 89.4
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "7f07faf0a6836ca818aadc2c466afa3c428c444f756af1e634a3d48d92e3b0bd"
@@ -694,11 +691,11 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 85.2,
+          "ranking_score_0_100": 83.8,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 100.0,
-            "recency": 96.1
+            "recency": 89.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "21f102dedbcec9dc8a2d38bf286cc4d2970e3deeed7c328beabbd6cd2c2a5db3"
@@ -716,11 +713,11 @@
           "source_tier": "未同儕審查研究",
           "why_it_matters": "這是前沿研究線索，不代表已被同儕審查或可直接部署；先找程式碼與獨立重現。",
           "next_action": "只摘一個可驗證方法；找到程式碼或獨立重現前，先列入觀察清單。",
-          "ranking_score_0_100": 77.7,
+          "ranking_score_0_100": 76.3,
           "ranking_components_0_100": {
             "source_quality": 72.0,
             "keyword_relevance": 75.0,
-            "recency": 96.1
+            "recency": 89.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "d4eff19e4b90a9cfd5724d121c36c3667e7a257d8f465b25c85c8c2069c16557"
@@ -738,14 +735,36 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "讀方法與限制段，確認基準、樣本與失敗案例，再決定是否納入你的評測集。",
-          "ranking_score_0_100": 64.1,
+          "ranking_score_0_100": 62.7,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 47.9
+            "recency": 40.9
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "7f4320d60f2183710dfda009b2bb05caa35b55cacc7523b630ffa6d39f024d83"
+        },
+        {
+          "id": "deepmind-blog:eae2e5f8a61966bbe6cb",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "created_at": "2026-12-15T17:53:30+00:00",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "text": "How Gemini 4 is helping scientists accelerate their research",
+          "source_key": "deepmind-blog",
+          "category_id": "model-progress",
+          "source_label": "Google DeepMind Blog",
+          "source_type": "official_feed",
+          "source_tier": "官方研究",
+          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+          "ranking_score_0_100": 62.5,
+          "ranking_components_0_100": {
+            "source_quality": 100.0,
+            "keyword_relevance": 25.0,
+            "recency": 24.8
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "a1c68acc9bb59bbc2797435295d5f4c6a2cac0579095dca44f2c38f89269df68"
         },
         {
           "id": "huggingface-blog:ee706ac258555a120e84",
@@ -760,14 +779,36 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 63.7,
+          "ranking_score_0_100": 62.3,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 46.1
+            "recency": 39.1
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "8588973b51f65507f817fa4560f5a99e7d00d208ccd6ae522b4827638262392c"
+        },
+        {
+          "id": "deepmind-blog:5efddc4eda891ef0d9d4",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "created_at": "2026-12-15T09:55:26+00:00",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "text": "Gemini Decision 2: A frontier decision model",
+          "source_key": "deepmind-blog",
+          "category_id": "model-progress",
+          "source_label": "Google DeepMind Blog",
+          "source_type": "official_feed",
+          "source_tier": "官方研究",
+          "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
+          "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
+          "ranking_score_0_100": 62.0,
+          "ranking_components_0_100": {
+            "source_quality": 100.0,
+            "keyword_relevance": 25.0,
+            "recency": 22.4
+          },
+          "decision_use": "learning_context_not_execution_gate",
+          "integrity_hash": "9ea33e9cb27b51b9152d12f8ec44df1df360b0222da1a03ee3344cab4c1bcec9"
         },
         {
           "id": "huggingface-blog:a83e276b86e03943633c",
@@ -782,11 +823,11 @@
           "source_tier": "官方平台",
           "why_it_matters": "這是模型或工程進展；只有在方法公開、可重現且改善實際瓶頸時才提高權重。",
           "next_action": "用 10 個你自己的真實案例做最小測試，保留失敗紀錄，不只看官方示範。",
-          "ranking_score_0_100": 60.7,
+          "ranking_score_0_100": 59.3,
           "ranking_components_0_100": {
             "source_quality": 94.0,
             "keyword_relevance": 25.0,
-            "recency": 31.0
+            "recency": 24.0
           },
           "decision_use": "learning_context_not_execution_gate",
           "integrity_hash": "bea29c1a9a25b5eaa00579124c64ba418f9b59cdb754743b5af22299420603a1"
